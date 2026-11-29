@@ -1,586 +1,499 @@
 {
   "week": {
-    "start": "2026-11-15",
-    "end": "2026-11-22",
-    "generated_utc": "2026-11-22T16:03:26.693880"
+    "start": "2026-11-22",
+    "end": "2026-11-29",
+    "generated_utc": "2026-11-29T16:49:35.253468"
   },
   "top": [
     {
-      "title": "The vibe-coding revolution is coming to all the gadgets",
-      "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-      "published": "2026-11-22T13:00:00",
-      "source": "theverge.com",
-      "summary": "People all over the world are discovering that they can use large language models to hack their hardware simply by prompting Claude Code or Codex to do it. But when Claude Code first had its “oh my gosh it works” moment in late 2025, developers began leaning on the tools even more — and non-developers began discovering they, too, could build software now. Some users will find incredible new functionality for their tech; others will find they’ve created extraordinarily large and expensive paperweights.",
-      "category": "Portada"
-    },
-    {
-      "title": "Google ha convertido Gemini en una tabla periódica. El problema es que ahora hay dos modelos de programación y ninguna pista de cuál elegir",
-      "link": "https://www.xataka.com/robotica-e-ia/google-ha-convertido-gemini-tabla-periodica-problema-que-ahora-hay-dos-modelos-programacion-ninguna-pista-cual-elegir",
-      "published": "2026-11-22T13:00:29",
+      "title": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
+      "link": "https://www.xataka.com/robotica-e-ia/revuelo-t3-code-programar-ia-explicado-software-open-source-que-usa-telemetria-para-identificar-al-usuario",
+      "published": "2026-11-27T08:00:21",
       "source": "xataka.com",
-      "summary": "La evolución pasó de multiplicar los modelos a simplificarlos: ChatGPT, Claude, Gemini y los demás redujeron sus opciones para facilitar que los usuarios eligiesen. Gemini había recuperado terreno con los modelos de la tercera generación , aunque no tardó en ver cómo Claude Fable 5 o GPT-6 Sol veían a Google por el retrovisor, mientras el prometido Gemini 3.5 Pro acababa cancelado. Imagen de portada | ChatGPT editada En Xataka | Google ha presentado Gemini 4 pero casi nadie puede usarlo: es la nueva realidad de los modelos IA de vanguardia Facebook Twitter Flipboard E-mail Temas Robótica e IA Inteligencia artificial Gemini Google Tecnología Los mejores comentarios: Ver 2 comentarios Temas de",
+      "summary": "La programación se incluye en herramientas comerciales , como Claude, ChatGPT o Gemini, aunque tenemos a nuestro alcance otras herramientas especializadas que hasta se distribuyen bajo código abierto. Análisis Xataka Selección Ciencia Movilidad Magnet Premios Xataka WhatsApp Tiktok Telegram Instagram Youtube Suscríbete a PARTNERS Innovación Volvo HOY SE HABLA DE China Tim Cook NASA Generación Z Café IA Frío Mapa Multa Japón El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario T3 Code presumía de no tener telemetría, pero la activaba por defecto y leía los identificadores de Claude y Codex Que una aplicación sea open sour",
       "category": "Portada"
     },
     {
-      "title": "Meta’s Carbon Emissions Went Up 45% Last Year. AI Is Making It Worse",
-      "link": "https://www.cnet.com/tech/services-and-software/meta-sustainability-report-2026-carbon-emissions-ai/",
-      "published": "2026-11-20T19:42:28",
-      "source": "cnet.com",
-      "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. In Meta’s 2026 sustainability report , released on Thursday, Meta’s data center and sustainability chiefs wrote that the company is “re-evaluating our timelines, sequencing, and interim milestones — including the 2030 timeframe for our net zero emissions goal and our near-term intensity targets.” In an emailed statement to CNET, a Meta spokesperson added, “We remain committed to net zero, but are re-evaluating the 2030 timeline … We’ll continue to invest in emissions reductions.” It’s a disappointing, if unsurprising, announcement. Gemini Tech Tech Mobile Home Entertainment VPN Computing S",
-      "category": "Portada"
-    },
-    {
-      "title": "The Download: inside the quest to make our minds immortal",
-      "link": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
-      "published": "2026-11-20T13:10:00",
+      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "published": "2026-11-27T13:00:00",
       "source": "technologyreview.com",
-      "summary": "AI could lead to convincing mind clones: Large language models are making it possible to build AI copies of people that act quite like the real thing. by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff ",
+      "summary": "by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff has deepened fears of an AI bubble. By Thomas Macaulay archive page November 27, 2026 This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's g",
       "category": "Portada"
     },
     {
-      "title": "Premier League Soccer: Stream Liverpool vs. Man United Live From Anywhere",
-      "link": "https://www.cnet.com/tech/services-and-software/premier-league-soccer-stream-liverpool-vs-man-united-live-from-anywhere/",
-      "published": "2026-11-22T13:30:00",
+      "title": "Tired of Sudden Outages? Your Go-To Prep Guide for Everyday Disruptions",
+      "link": "https://www.cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies/",
+      "published": "2026-11-28T13:00:00",
       "source": "cnet.com",
       "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
+      "category": "Portada"
+    },
+    {
+      "title": "Our 2027 Innovators Under 35 competition is now open",
+      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+      "published": "2026-11-27T10:48:47",
+      "source": "technologyreview.com",
+      "summary": "by Amy Nordrum Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Culture Love is infrastructure A story about self-aware cities, direct democracy, and a steamy romance. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of the most formidable problems society f",
+      "category": "Portada"
+    },
+    {
+      "title": "How cutting-edge prosthetics can help probe the human mind",
+      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+      "published": "2026-11-27T10:00:00",
+      "source": "technologyreview.com",
+      "summary": "by Jessica Hamzelou Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Biotechnology and health An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Scientists hope it could be used to reconstruct a person’s inner thoughts, mental images, or even dreams. By Jessica Hamzelou archive page November 27, 2026 Courtesy of the University of Utah Ov",
       "category": "Portada"
     }
   ],
   "sections": {
     "Modelos": [
       {
-        "title": "¿Es GTA VI el último juego a gran escala desarrollado sin usar IA?",
-        "link": "https://www.xataka.com/videojuegos/gta-vi-ultimo-gran-juego-desarrollado-usar-ia",
-        "published": "2026-11-22T12:30:27",
+        "title": "En silencio, China ya hace casi una de cada once memorias DRAM del mundo: la IA paga sus fábricas",
+        "link": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
+        "published": "2026-11-28T11:00:00",
         "source": "xataka.com",
-        "summary": "Business Insider compartía que los empleados de Take-Two se les anima a usar herramientas como Claude y Gemini . ¿Es GTA VI el último juego a gran escala desarrollado sin usar IA? También aterriza en un momento muy particular, pues la IA generativa sigue en su carrera por conquistar nuestras vidas y cada vez está más presente en el desarrollo de videojuegos.",
+        "summary": "En silencio, China ya hace casi una de cada once memorias DRAM del mundo: la IA paga sus fábricas Webedia Xataka Suscríbete a Secciones Cargando... En Xataka | El gran centro de IA de Huawei visto por satélite: China tiene energía, pero aún le faltan chips En Xataka | China necesita chips y Estados Unidos necesita energía: en la carrera de la IA las dos grandes potencias tienen caminos divergentes Portada | Generada por Xataka con Gemini TSMC Facebook Twitter Flipboard E-mail Temas Robótica e IA Componentes China Chip Memoria CXMT YMTC Tecnología Inteligencia artificial Los mejores comentarios: Ver 3 comentarios Temas de interés Mejores moviles 2026 iPhone plegable Android 17 Claude Móviles ",
         "category": "Modelos"
       },
       {
-        "title": "Even the Iconic Google Home Page Can’t Survive the Push for More AI",
-        "link": "https://www.cnet.com/tech/services-and-software/google-home-page-new-ai-features/",
-        "published": "2026-11-21T00:01:42",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. It’s the same image-generation tool you can use on other Google platforms such as the Gemini app, Google AI Studio and AI Mode in Search. Read full bio Alex Valdes Read full bio Edited by Gael Cooper November 20, 2026, 7:01 pm ET 3 min read Google's AI system Gemini has topped 1 billion users worldwide less than three years after launching.",
+        "title": "Inteligencia artificial, mucho más que ChatGPT y muy útil - Diario Palentino",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX3RRdDEyVURQZ1V3SHAtSWtzNkNPemYxMjhVQWxFYkZUQjJNMXJWUjJLRFZSUDlnRDAzWFRLQUNCQzNtOWIxV0FCc3I3ZVp3RXI5T3pJUk1kZVJxT0treGo0VGs2SzU2SHRhWHQxUThGeUQ2R1p3QzNDemZQc3FPTFVqYXFMeVg4bGF4d25HSHNfV1dpa2E3M0FYb0VFZHdsRGZMM0cwUmpOVW0wdS03ZTZlTy1nVGN1X0hqdms0LWdLYXROUEU5RWlFcTZ2bWIwRXV1dEZ3?oc=5",
+        "published": "2026-11-29T12:30:00",
+        "source": "news.google.com",
+        "summary": "Google News",
         "category": "Modelos"
       },
       {
-        "title": "Barcelona vs. Villarreal: How to Livestream La Liga Soccer",
-        "link": "https://www.cnet.com/tech/services-and-software/barcelona-vs-villarreal-how-to-livestream-la-liga-soccer/",
-        "published": "2026-11-22T01:00:00",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
-        "category": "Modelos"
-      },
-      {
-        "title": "Real Madrid vs. Celta Vigo: How to Livestream La Liga Soccer",
-        "link": "https://www.cnet.com/tech/services-and-software/real-madrid-vs-celta-vigo-how-to-livestream-la-liga-soccer/",
-        "published": "2026-11-21T17:15:00",
+        "title": "Watch DirecTV’s Entertainment Package for $50 a Month for the First 2 Months Thanks to This Black Friday Deal",
+        "link": "https://www.cnet.com/deals/directv-entertainment-black-friday-deal/",
+        "published": "2026-11-27T22:34:22",
         "source": "cnet.com",
         "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
         "category": "Modelos"
       },
       {
-        "title": "Premier League Soccer: Stream Newcastle vs. Arsenal Live From Anywhere",
-        "link": "https://www.cnet.com/tech/services-and-software/premier-league-soccer-stream-newcastle-vs-arsenal-live-from-anywhere/",
-        "published": "2026-11-21T14:30:00",
+        "title": "‘Tracker’ Season 4 Release Schedule: When to Watch New Episodes on Paramount Plus",
+        "link": "https://www.cnet.com/tech/services-and-software/tracker-season-4-release-schedule-when-to-watch/",
+        "published": "2026-11-27T13:00:00",
         "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
+        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Tech > Services & Software > Streaming Services ‘Tracker’ Season 4 Release Schedule: When to Watch New Episodes on Paramount Plus Episode 8 of Tracker, season 4 airs this week. 'Tracker' Season 4 Release Schedule: When to Watch New Episodes on Paramount Plus - CNET Skip to content Your Guide To a Better Future Add as a preferred source on Google Open Close Your Guide To a Better Future 100 Days of Holiday News AI Tech Home Entertainment Reviews Best Products Deals Search Search Close Trending Today 🔥 Our gifting experts are obsessively searching for holiday gifts that are unique, thoughtfu",
         "category": "Modelos"
       },
       {
-        "title": "Premier League Soccer: Stream Chelsea vs. Leeds Live From Anywhere",
-        "link": "https://www.cnet.com/tech/services-and-software/premier-league-soccer-stream-chelsea-vs-leeds-live-from-anywhere/",
-        "published": "2026-11-21T12:00:00",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
-        "category": "Modelos"
-      },
-      {
-        "title": "Premier League Soccer: Stream Man City vs. Fulham Live From Anywhere",
-        "link": "https://www.cnet.com/tech/services-and-software/premier-league-soccer-stream-man-city-vs-fulham-live/",
-        "published": "2026-11-21T09:30:00",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
-        "category": "Modelos"
-      },
-      {
-        "title": "Anthropic’s $1.5 Trillion IPO Hasn’t Eased Anxiety About AI",
-        "link": "https://www.cnet.com/news-live/anthropic-ipo-live-blog-2026-updates/",
-        "published": "2026-11-19T13:45:39",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. OpenAI released GPT-6.2 Astra and Sol, to a less-than-warm reception from some AI experts. And not to be forgotten, Google released Gemini 4 Neon, continuing its trend of naming models after periodic table elements.",
-        "category": "Modelos"
-      },
-      {
-        "title": "Signal Is Blocking Screenshots to Protect Your Messages from AI Agents",
-        "link": "https://www.cnet.com/tech/services-and-software/signal-text-message-screenshots/",
-        "published": "2026-11-20T19:48:39",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Tech > Services & Software > AI Signal Is Blocking Screenshots to Protect Your Messages from AI Agents Encryption can't protect your messages from an AI agent peeking over your shoulder. Signal Is Blocking Screenshots to Protect Your Messages from AI Agents - CNET Skip to content Your Guide To a Better Future Add as a preferred source on Google Open Close Your Guide To a Better Future 100 Days of Holiday News AI Tech Home Entertainment Reviews Best Products Deals Search Search Close Trending Today 🔥 Our gifting experts are obsessively searching for holiday gifts that are unique, thoughtful",
-        "category": "Modelos"
-      },
-      {
-        "title": "Apple TV’s Black Friday Deal Is Here: Score 6 Months for Over 50% Off",
-        "link": "https://www.cnet.com/deals/apple-tv-black-friday-deal/",
-        "published": "2026-11-20T19:39:12",
-        "source": "cnet.com",
-        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
-        "category": "Modelos"
-      },
-      {
-        "title": "Google Gemini Partners With Watch Duty to Clear Static From Firefighter Radio",
-        "link": "https://www.cnet.com/tech/services-and-software/google-gemini-clears-firefighter-radio-static/",
-        "published": "2026-11-20T17:00:00",
-        "source": "cnet.com",
-        "summary": "The alert stemmed from a nearly unintelligible, static-filled 911 call that the Gemini tool transcribed in under 30 seconds. Tyler Lacoma Senior Editor / Home Security and Smart Home Tyler has worked on, lived with and tested all types of smart home and security technology for over a dozen years, explaining the latest features, privacy tricks and top recommendations.… Read full bio Tyler Lacoma Senior Editor / Home Security and Smart Home Read full bio Edited by Gael Cooper November 20, 2026, 12:00 pm ET 2 min read Gemini is providing firefighters with a new tool to make radio communications clearer. Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ",
-        "category": "Modelos"
-      },
-      {
-        "title": "Alguien ha creado un modelo de IA que cabe en un disquete y funciona en un 486 con MS-DOS. Lo ha programado otra IA",
-        "link": "https://www.xataka.com/robotica-e-ia/alguien-ha-creado-modelo-ia-que-disquete-funciona-486-ms-dos-ha-programado-otra-ia",
-        "published": "2026-11-17T13:01:26",
+        "title": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA. Los he probado y basta cambiar unas frases para engañarlos",
+        "link": "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos",
+        "published": "2026-11-27T12:00:22",
         "source": "xataka.com",
-        "summary": "Un usuario de Reddit compartía recientemente otra de estas proezas, en este caso la de crear un modelo de lenguaje de IA funcional que pueda arrancar en MS-DOS. TINY 2.1 utiliza la misma arquitectura básica que ChatGPT , Claude , o cualquier otra herramienta de IA conocida, pero a una escala diminuta. Se llama Tiny 2.1 y lo puedes descargar y ejecutar de forma muy sencilla.",
+        "summary": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA. Los detectores de texto generado por IA no son algo nuevo: GPTZero es el veterano , y Pangram se ha hecho conocido desde que Substack lo integró en su plataforma. Análisis Xataka Selección Ciencia Movilidad Magnet Premios Xataka WhatsApp Tiktok Telegram Instagram Youtube Suscríbete a PARTNERS Innovación Volvo HOY SE HABLA DE China Tim Cook NASA Generación Z Café IA Frío Mapa Multa Japón GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA.",
         "category": "Modelos"
       },
       {
-        "title": "El transatlántico Anthropic sale a bolsa entre avisos de iceberg: \"Todo en la IA es catastróficamente vulnerable\"",
-        "link": "https://www.eldiario.es/tecnologia/transatlantico-anthropic-sale-bolsa-avisos-iceberg-ia-catastroficamente-vulnerable_1_13668595.html",
-        "published": "2026-11-18T21:11:54",
-        "source": "eldiario.es",
-        "summary": "Investigadores españoles demuestran que ChatGPT, Gemini, Claude y otras IA filtran datos de los chats a anunciantes ¿Podría ser Anthropic la desencadenante de esos problemas? Actualiza tus datos para renovar la cuota y no causar baja como socio/a de elDiario.es Actualizar datos Política Internacional Economía Opinión Cultura Clima Igualdad Desalambre Vertele Juegos El transatlántico Anthropic sale a bolsa entre avisos de iceberg: “Todo en la IA es catastróficamente vulnerable” El laboratorio que ha creado Claude se estrena este jueves con 81.000 millones de pérdidas y gastos que le exigirán facturar más que Apple y Nvidia juntas en un mercado que ya da muestras fatiga — Investigadores españo",
+        "title": "How to Watch the 2026 Macy’s Thanksgiving Day Parade Without Cable",
+        "link": "https://www.cnet.com/tech/services-and-software/macys-thanksgiving-day-parade-how-to-watch/",
+        "published": "2026-11-25T22:00:00",
+        "source": "cnet.com",
+        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
         "category": "Modelos"
       },
       {
-        "title": "Europa apuesta 500 millones por este robot sin cabeza para competir en robótica",
-        "link": "https://www.xataka.com/robotica-e-ia/cabeza-500-millones-robot-genesis-ai-que-europa-quiere-dar-punetazo-robotica",
-        "published": "2026-11-21T11:00:00",
+        "title": "New To-Do List Item: Find Replacement for Microsoft To Do",
+        "link": "https://www.cnet.com/tech/services-and-software/microsoft-retiring-to-do-planner-app/",
+        "published": "2026-11-25T21:30:20",
+        "source": "cnet.com",
+        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
+        "category": "Modelos"
+      },
+      {
+        "title": "Black Friday’s Disney Plus and Hulu Bundle Is Still Available, Though Not for Much Longer",
+        "link": "https://www.cnet.com/deals/disney-plus-hulu-black-friday/",
+        "published": "2026-11-25T20:49:19",
+        "source": "cnet.com",
+        "summary": "Explore News AI AI Atlas Best AI Image Generators Best AI Chatbots Best AI Website Builders ChatGPT vs. Gemini Tech Tech Mobile Home Entertainment VPN Computing Services & Software Gaming Laptops Streaming Services Web Hosting Home Home Internet Home Security Kitchen & Household Smart Home Energy & Utilities Yard & Outdoors Smart Plugs Entertainment Culture Internet Culture Entertainment Sports Fashion Wellness Nutrition Fitness Personal Care Medical Mental Health Cover Stories Reviews Best Products Best VPN Services Best Web Hosting Services Best TVs Best Identity Theft Protections Best Mesh Wi-Fi Routers Best Robot Vacuums Best Smart Locks Best Phone Plans Best Printers Best Laptops Best B",
+        "category": "Modelos"
+      },
+      {
+        "title": "\"Tenemos que prepararnos para los próximos meses\": el presidente de Microsoft alerta del riesgo de más caídas ligado a la IA",
+        "link": "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia",
+        "published": "2026-11-26T21:00:29",
         "source": "xataka.com",
-        "summary": "Europa apuesta 500 millones por este robot sin cabeza para competir en robótica Webedia Xataka Suscríbete a Secciones Cargando... Que una startup consiga dinero no es noticia, que haya una empresa europea, tampoco (aunque seamos sinceras, es rara avis y es a medias), lo verdaderamente llamativo es su planteamiento: cuando todo el sector apuesta por lo humanoide, aparece un robot sin silueta humana, ni piernas ni cabeza. Lo que dice el CEO de la empresa de robótica que acaba de levantar 500 millones Sin comentarios Facebook Twitter Flipboard E-mail 2026-11-22T10:52:07Z Eva R.",
+        "summary": "\"Tenemos que prepararnos para los próximos meses\": el presidente de Microsoft alerta del riesgo de más caídas ligado a la IA Webedia Xataka Suscríbete a Secciones Cargando... Según los resultados publicados en octubre , sus socios descubrieron al menos 129.000 vulnerabilidades verificadas entre abril y julio con ayuda de los modelos Claude Mythos. La llegada de herramientas de inteligencia artificial capaces de analizar el código está alterando ese equilibrio .",
         "category": "Modelos"
       },
       {
-        "title": "El negocio circular de Anthropic: Amazon y Google son accionistas, proveedores y canal de venta a la vez",
-        "link": "https://www.xataka.com/empresas-y-economia/amazon-google-accionistas-proveedores-canal-venta-anthropic-todo-a-vez",
-        "published": "2026-11-19T16:00:00",
+        "title": "La inseguridad se ha convertido en una condición estructural de Internet",
+        "link": "https://www.xataka.com/opinion/inseguridad-se-ha-convertido-condicion-estructural-internet",
+        "published": "2026-11-26T17:00:25",
         "source": "xataka.com",
-        "summary": "En esas tiendas, Claude compite con Gemini y con los modelos de Amazon. Además, los clientes de esas dos nubes contratan Claude desde su cuenta de siempre. El negocio circular de Anthropic: Amazon y Google son accionistas, proveedores y canal de venta a la vez Webedia Xataka Suscríbete a Secciones Cargando...",
+        "summary": "La inseguridad se ha convertido en una condición estructural de Internet Webedia Xataka Suscríbete a Secciones Cargando... Lo primero que nos dicen los expertos es instalar actualizaciones, usar contraseñas complejas y distintas, activar la verificación en dos pasos, y, en el caso de negocios, contratar a alguien que sepa lo que hace con tus sistemas. Hay más ejemplos, pero lo que más llamativo me parece es que si hacemos una lista de hackeos de 2026, no vamos a hablar de tipos con capucha.",
         "category": "Modelos"
       }
     ],
     "Herramientas": [
       {
-        "title": "The most misunderstood graph in AI just got a major update",
-        "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-        "published": "2026-11-20T18:15:15",
+        "title": "AI is straining America’s open records systems",
+        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+        "published": "2026-11-25T10:00:00",
         "source": "technologyreview.com",
-        "summary": "METR evaluated models by having them attempt a large suite of tasks, each of which had also been completed by humans. By Grace Huckins archive page November 20, 2026 Stephanie Arnett/MIT Technology Review EXECUTIVE SUMMARY A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. But, he adds, “there is just such a lot more to be done to actually get a fuller understanding.” by Grace Huckins Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t rea",
+        "summary": "Panton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering everything from road salt to computers to toilet paper. “The alternative sets a dangerous precedent for a person being able to hold government accountable.” by Matthew King Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Artificial intelligence Don’t",
         "category": "Herramientas"
       },
       {
-        "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-        "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-        "published": "2026-11-18T19:19:33",
-        "source": "arstechnica.com",
-        "summary": "And following Reuters’ reporting, both Apple and Google are already weighing potential changes to “give people more control over what they authorize with AI agents.” Apple, in particular, seemed disturbed by how Muse may be manipulating accessibility tools for people with disabilities. Some unexpected Muse outputs responded to questions that staffers never asked. But Roberts declined to respond to Reuters’ questions on the prevalence or persistence of the issues the AI team member discussed.",
-        "category": "Herramientas"
-      },
-      {
-        "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-        "link": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-        "published": "2026-11-19T13:10:00",
+        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+        "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+        "published": "2026-11-26T13:10:00",
         "source": "technologyreview.com",
-        "summary": "by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff has deepened fears of an AI bubble. By Thomas Macaulay archive page November 19, 2026 This is today's edition of The Download , our weekday newsletter ",
+        "summary": "by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff has deepened fears of an AI bubble. By Thomas Macaulay archive page November 26, 2026 This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's g",
         "category": "Herramientas"
       },
       {
-        "title": "A human liver has been kept alive outside the body for a record seven weeks",
-        "link": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/",
-        "published": "2026-11-19T12:00:00",
+        "title": "The next generation of bionic hands is here—and they can feel",
+        "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+        "published": "2026-11-26T09:59:00",
         "source": "technologyreview.com",
-        "summary": "“Basically, that’s a concept that’s entirely new.” by Antonio Regalado Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive Biotechnology and health Young organs may not be a fountain of youth for recipients New studies pour cold water on a prominent rejuvenation idea. “Our group is the only one in the world to have maintained a human ",
+        "summary": "“I am not going to benefit from this … I wanted to be a part of this in the context of being able to help push the technology forward.” by Jessica Hamzelou Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Biotechnology and health An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Scientists hope it could be used to reconstruct a person’s",
         "category": "Herramientas"
       },
       {
-        "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-        "link": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-        "published": "2026-11-19T20:19:28",
-        "source": "arstechnica.com",
-        "summary": "Ashley Belanger – Nov 19, 2026 3:19 pm | 195 Credit: busypix | iStock Unreleased Credit: busypix | iStock Unreleased Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav In October 2025, four Black high school students were sharing Cool Ranch Doritos after football practice, winding down and waiting for their rides home. For a Black student, especially a young Black man in America, that is a life-or-death situation.” As AI tools are increasingly positioned as public safety solutions, the Lawyers Committee is pushing for police reform when cops or officials appear to be blindly trusting AI, their press rel",
-        "category": "Herramientas"
-      },
-      {
-        "title": "What a billion-dollar deal says about the US battery market",
-        "link": "https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/",
-        "published": "2026-11-19T11:00:00",
-        "source": "technologyreview.com",
-        "summary": "While batteries can be a major tool to help drive the energy transition and cut emissions, right now much of the industry is more focused on geopolitics. by Casey Crownhart Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive Climate change and energy 2026 Climate Tech Companies to Watch By Amy Nordrum archive page Inside the quest to ",
-        "category": "Herramientas"
-      },
-      {
-        "title": "Google rolls out new search homepage with AI chat history and no search button",
-        "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-        "published": "2026-11-20T21:58:29",
-        "source": "arstechnica.com",
-        "summary": "Google rolls out new search homepage with AI chat history and no search button - Ars Technica Skip to content Ars Technica home Sections Forum Subscribe Search AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Feature Reviews AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Forum Subscribe Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Pin to story Theme HyperLight Day & Night Dark System Search Sign In AI creep Google rolls out new search homepage with AI chat history and no search button Google search is making it even easier to access AI tools on the search page. There’s an ima",
-        "category": "Herramientas"
-      },
-      {
-        "title": "Hydropower hit record lows in the US Southwest this summer",
-        "link": "https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/",
-        "published": "2026-11-17T17:52:10",
-        "source": "technologyreview.com",
-        "summary": "The water can be released through turbines, generating electricity on demand. Residents and farmers in the US Southwest, a region that includes Arizona, New Mexico, and parts of Nevada and California, rely on water that melts in the spring from snowpack in the mountains and is slowly allowed to flow south via dam releases. by Casey Crownhart Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you",
-        "category": "Herramientas"
-      },
-      {
-        "title": "The Download: AI learns to smell and hydropower struggles",
-        "link": "https://www.technologyreview.com/2026/11/18/1148845/the-download-ai-learns-to-smell-hydropower-struggles/",
-        "published": "2026-11-18T13:10:00",
-        "source": "technologyreview.com",
-        "summary": "by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff has deepened fears of an AI bubble. By Thomas Macaulay archive page November 18, 2026 This is today's edition of The Download , our weekday newsletter ",
-        "category": "Herramientas"
-      },
-      {
-        "title": "This smell startup says its AI nose is as good as a human’s",
-        "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-        "published": "2026-11-18T10:20:30",
-        "source": "technologyreview.com",
-        "summary": "by Amit Katwala Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive Artificial intelligence Don’t be fooled—LLMs don’t reason Ten years after AlphaGo’s match against Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible. But are medical diagnostics and threat detection a sniff too far? Th",
-        "category": "Herramientas"
-      },
-      {
-        "title": "The FBI and USDA were reportedly hacked",
-        "link": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-        "published": "2026-11-21T17:42:27",
+        "title": "Iran reportedly used Starlink in war with US",
+        "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+        "published": "2026-11-29T16:07:29",
         "source": "theverge.com",
-        "summary": "The FBI and USDA were reportedly hacked | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "Iran reportedly used Starlink in war with US | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Herramientas"
       },
       {
-        "title": "Roundtables: Inside the Quest for Cognitive Immortality",
-        "link": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
-        "published": "2026-11-17T18:46:47",
+        "title": "How data centers are driving a US natural-gas boom",
+        "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+        "published": "2026-11-25T17:00:00",
         "source": "technologyreview.com",
-        "summary": "This researcher wants to replace your brain, little by little < by MIT Technology Review Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven Young organs may not be a fountain of youth for recipients Jessica Hamzelou An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou Deep Dive Biotechnology and health Young organs may not be a fountain of youth for recipients New studies pour cold water on a prominent rejuvenation idea. By Jessica Hamzelou archive page An AI “mind-read",
+        "summary": "by Casey Crownhart Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Climate change and energy Inside the quest to combat Arctic fires and save the planet’s frozen carbon These scientists hope that fire-spotting satellites, AI tools and ancient land practices could preserve the world’s vulnerable permafrost—and the vast carbon it stores. By Casey Crownhart archive page ",
         "category": "Herramientas"
       },
       {
-        "title": "La Laguna congrega a expertos de primer nivel sobre inteligencia artificial para acercar estas herramientas a la ciudadanía el tejido empresarial - Ayuntamiento de San Cristóbal de La Laguna",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNallsVE4wbEFjeHBsNW9mT2dVSnJXTDljTGRINXVvUUZuMDRzaEpMVVA5YzJjY096VXdJd2lyZ205dUZBakJmVEk4Y0ZQNnF3eE9RYl96bG9ka0tWZjFEWXppYld6TkRzT2t4ank4Q0IzcXBtVkliNk1qZkF6VEVuQWhEeEk1YUYxNkI4aXRkaUxoUnFLbEZ3XzRmUXZ5RVFWVWI5bmxzSi1rRFhMQXlhTDk0OGdCRHZWNTJ3QWxGOUlHZmxBTkZVem4tTC1oM1luajhITnlFSERZbFV3RXNFRWF4M0RndDJ2SUlMY05WN0xDNTkyWkFqZ1daa0UyQ3VJdzRFczhQT3FrRzZmTjVybGFLQmVKX1J2aHQwb1JjQQ?oc=5",
-        "published": "2026-11-18T11:49:34",
+        "title": "The Download: AI’s gas power boom and a consciousness reality check",
+        "link": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
+        "published": "2026-11-24T13:10:00",
+        "source": "technologyreview.com",
+        "summary": "by Thomas Macaulay Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive The Download The Download: the agentic web arrives and the drive for safer roads Plus: A $1 trillion tech selloff has deepened fears of an AI bubble. By Thomas Macaulay archive page November 24, 2026 This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's g",
+        "category": "Herramientas"
+      },
+      {
+        "title": "Data centers are getting their own natural gas power plants",
+        "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
+        "published": "2026-11-24T11:00:00",
+        "source": "technologyreview.com",
+        "summary": "“There are potentially good solutions and bad solutions … Rushing off the grid and putting in your own behind-the-meter gas is probably a bad way, because it’s still going to raise other people’s bills, and it’s not great for the environment.” by Casey Crownhart Share Share story on linkedin Share story on facebook Share story on email Popular Don’t be fooled—LLMs don’t reason Thore Graepel “We were looking at it wrong”: The explosive claim that’s upended the AI world Will Douglas Heaven An AI “mind-reading” tool can reconstruct what you’re looking at from a brain scan Jessica Hamzelou The agentic web is here Grace Huckins Deep Dive Climate change and energy Inside the quest to combat Arctic",
+        "category": "Herramientas"
+      },
+      {
+        "title": "The Download: AI swamping open records, and firefighting for permafrost",
+        "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+        "published": "2026-11-25T13:10:00",
+        "source": "technologyreview.com",
+        "summary": "The Download: AI swamping open records, and firefighting for permafrost | MIT Technology Review Skip to Content Menu MIT Technology Review MIT Technology Review The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review MIT Technology Review The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue The Download The Download: AI swamping open records, and firefighting for permafrost Plus: Hackers reportedly used an AI tool to breach US spy agencies. by Thomas Macaulay Share Share story on linkedin Share story on f",
+        "category": "Herramientas"
+      },
+      {
+        "title": "La inteligencia artificial entra en los programas electorales con distintas prioridades - Revista Capital",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDVWMFhLUVVhOWxrMWFNYXIycFMyZzQ5M3dqRWNvOG5lZTNRNTN4OHBBZ3dyNktBSmQ3LXVLQXpCVFNqMFAzYXdHdHgtU2ZNc2VPN0JXemkyRVVGcVUtcXFXc0VFdnFldVF4YWgtQ00yZHZ5em40RllKajlOUGZUd2ctRk9OVDhtSUY4WkRrcnByNzdycUl5MnZyb19VWk9FdzdrQnlhVXhDMzlKVE8wbldhcmY4R1hCOUs3Slg1QW5nT2s?oc=5",
+        "published": "2026-11-27T16:47:29",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Herramientas"
       },
       {
-        "title": "La inteligencia artificial como herramienta para el crecimiento en América Latina - Casa de América",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSURGbFZ6WHZMbDM3aUJsUm5SbGVUOFVoclFRd3pNZlNKX3ctc1JtTEJtLVJCR3kxeHZHaEh3bU1nOHJicFlrd1VjVmd5VGtRWk45eHcwa1FlV1p5ODd3SGNRMi16MzFLSU5BZEJnZGNtQm9yT0VZZmJGR0ZkeGFSU2ljbUQtZnpnMmdiYzd4SUlHYmhDNkVjNjhwaFlaVkpNbWFRYnV5dy0tMHZZRWd4Q1VJMTlMMW9fYjEw?oc=5",
-        "published": "2026-11-17T08:00:00",
+        "title": "Taiwán sufre la mayor fuga de capital extranjero de su historia y la IA es la gran sospechosa",
+        "link": "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa",
+        "published": "2026-11-27T14:02:20",
+        "source": "xataka.com",
+        "summary": "Taiwán sufre la mayor fuga de capital extranjero de su historia y la IA es la gran sospechosa Webedia Xataka Suscríbete a Secciones Cargando... Tal y como comparten desde Bloomberg, la causa apunta a la misma preocupación por la IA que ha estado sacudiendo los mercados en otras regiones. Según comparte el medio, las ventas netas de inversores extranjeros han alcanzado los 1,09 billones de dólares taiwaneses (unos 33.100 millones de dólares estadounidenses) en noviembre.",
+        "category": "Herramientas"
+      },
+      {
+        "title": "La radioterapia con inteligencia artificial que combate el cáncer de próstata en cinco sesiones: \"Puedo morirme de otra cosa\" - El Mundo",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LMC1Md2NEaUpnaXJpSlJ6eUpPQk1ENTkwQWxKSVhRUzlUZGNTOHdOcndlb3dwT1NzN1BmLWlhVk4ycDhpZGtHc2hUMHZMRlhqTmpDcDd6TjlldWZuTzIwQmJXUkFIb0dLRXNMVzdWdGZTMUVFcmpjX0ZQTdIBe0FVX3lxTE9leFZJemx3WW5oMGp6aGtfUXV1SkJMTjNfQlNhZm43VURzYWhpQjdpdzhpVm5PVURZNnR6ZkU1eHRqaGphMGE2ekZTaWhhOEx4RTNDRFduYWpqS1dDY2h1ZVQtd0ptRUQ3bVdTdnNySUd0SEFBalJJNmotOA?oc=5",
+        "published": "2026-11-26T20:58:05",
         "source": "news.google.com",
         "summary": "Google News",
+        "category": "Herramientas"
+      },
+      {
+        "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+        "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+        "published": "2026-11-24T17:34:34",
+        "source": "arstechnica.com",
+        "summary": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted AI songs account for 6.3 percent of Tidal’s catalog, but it’s about to be zero. Tidal announced that in the coming weeks, it will fully ban AI music because of the harm it does to human artists. Artists can still use AI tools as long as the final product contains human elements.",
         "category": "Herramientas"
       }
     ],
     "Regulación": [
       {
-        "title": "Protesters storm Meta offices in India",
-        "link": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
-        "published": "2026-11-22T15:15:07",
+        "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+        "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+        "published": "2026-11-29T16:30:00",
         "source": "theverge.com",
-        "summary": "Protesters storm Meta offices in India | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "Nintendo’s Switch 2 console is $50 off for Black Friday",
-        "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-        "published": "2026-11-22T14:00:00",
+        "title": "The best Cyber Monday deals you can already shop",
+        "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+        "published": "2026-11-29T15:14:23",
         "source": "theverge.com",
-        "summary": "Nintendo’s Switch 2 console is $50 off for Black Friday | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "The best Cyber Monday deals you can already shop | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "‘The show is starting soon. Please turn on your headphones.’",
-        "link": "https://www.theverge.com/tech/1038879/off-broadway-love-me-auracast",
-        "published": "2026-11-22T14:00:00",
+        "title": "The best Cyber Monday deals on our favorite smart home gear",
+        "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+        "published": "2026-11-29T14:50:36",
         "source": "theverge.com",
-        "summary": "Please turn on your headphones.’ | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "The best Cyber Monday deals on our favorite smart home gear | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "How Tamagotchis got us hooked on digital pets",
-        "link": "https://www.theverge.com/podcast/1039716/tamagotchi-history-digital-pets-anniversary",
-        "published": "2026-11-22T13:15:27",
+        "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+        "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+        "published": "2026-11-29T14:15:00",
         "source": "theverge.com",
-        "summary": "How Tamagotchis got us hooked on digital pets | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "This excellent portable espresso grinder is on sale for Black Friday | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "Your questions about Apple HomeView’s audio, answered",
-        "link": "https://www.theverge.com/tech/1038713/apple-homeview-audio-smart-speaker-spotify-airplay",
-        "published": "2026-11-22T13:00:00",
+        "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+        "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "published": "2026-11-29T14:00:00",
         "source": "theverge.com",
-        "summary": "Apple HomeView audio review: Good sound, weird CarPlay apps | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "GTA 6’s Instagram clone is a time waster that’s worth your time | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "Contra la lógica de Silicon Valley, inteligencia artificial feminista - El Salto",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVlqRV8xT2lsOWlDclJnOXhURUNwNDV6YjRTYzdXOUZMbVpFSE1hcUpzOEZOU2JuaGpOb1d4YjFxejkwSzJrQUxBNUdpOS12Yk5GbXR3VHZvZ2VrbzYtS29ia1RzN09aS3d4WnduTUJJVnVXRTNHdVRqaUFwUVA1YlBycmlYeGF4NFM5NHo1WlM1NXpYMGJuZ3dmUTF4WEVVREdVMmZCV3JROUhWZ1E?oc=5",
-        "published": "2026-11-22T05:00:00",
+        "title": "Regular el uso de la inteligencia artificial en la videovigilancia de la población, uno de los retos de la próxima Legislatura: \"Conviertes un 600 en un Fórmula 1\" - Cadena SER",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNaThKSG1QYUNxSVBTY29hOWxkWW5Ub1cwQXZCSXlhSVJWd2E5WERQSWJjUnRFZXRDNG42NDlTNDlaLWVibWhpbzhKeHhuUWtVSHBBYnVxajVTMnN0VzVlREJqWW94cmloQVJnZC04dzc2X2JtclJZcW1WV25FN04wOUkzVk11MHpBbl9MNkw0RmNKMmlES3l1alhFUUJQSVB0ckQtR21IYUZNMWNndHpTVk5ISWVHQXZNakd5LUFJVzNjSU42TEd0OTNzUGpWTk5IOHZjVXdZY0RzMVBPNzVBNmNRS3NnQmc4cUk5bjJPUFV0eWlEdWZ3WU04UjF5TnNYbzI1TjRlZ0F0WHBFUDNjZ21IVE1vSXBFQm9EdGk4enh2ekFuZ0Fhd2dhNmRTNkdlRGswUEJCMDNKV045Mi15X3B0Uko4MzBSSmfSAcoCQVVfeXFMTWk4SkhtUGFDcUlQU2NvYTlsZFluVG9XMEF2Qkl5YUlSVndhOVhEUEliY1J0RWV0QzRuNjQ5UzQ5Wi1lYm1oaW84Snh4blFrVUhwQWJ1cWo1UzJzdFc1ZURCallveHJpaEFSZ2QtOHc3Nl9ibXJSWXFtVlduRTdOMDlJM1ZNdTB6QW5fTDZMNEZjSjJpREt5dWpYRVFCUElQdHJELUdtSGFGTTFjZ3R6U1ZOSEllR0F2TWpHeS1BSVczY0lONkxHdDkzc1BqVk5OSDh2Y1V3WWNEczFQTzc1QTZjUUtzZ0JnOHFJOW4yT1BVdHlpRHVmd1lNOFIxeU5zWG8yNU40ZWdBdFhwRVAzY2dtSFRNb0lwRUJvRHRpOHp4dnpBbmdBYXdnYTZkUzZHZURrMFBCQjAzSldOOTIteV9wdFJKODMwUkpn?oc=5",
+        "published": "2026-11-29T13:57:59",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Regulación"
       },
       {
-        "title": "Amazon is complaining about NYC Council on shipping labels, too",
-        "link": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-        "published": "2026-11-21T21:59:31",
+        "title": "The AO3 outage that threw the fanfic world into chaos",
+        "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "published": "2026-11-29T13:00:00",
         "source": "theverge.com",
-        "summary": "Amazon is complaining about NYC Council on shipping labels, too | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "The AO3 outage that threw the fanfic world into chaos | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "The UN fails to agree on rules regulating ‘killer robots’",
-        "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-        "published": "2026-11-21T20:03:37",
+        "title": "Almost every great Black Friday deal is still available",
+        "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "published": "2026-11-29T00:29:18",
         "source": "theverge.com",
-        "summary": "The UN fails to agree on rules regulating ‘killer robots’ | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "Almost every great Black Friday deal is still available | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "\"No basta con regular la inteligencia artificial, es necesario desarmarla y hacerla acogedora\" - Religión Digital",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWVCbWhkUHJzQU9wV3pMd09DUm1Sc0ptX2ZtbC1HaXVrM1hWOHZUdzZsQWpBLWJDanJkYXp2R0ZEVGtrWE90T0N5blFjZmk2YUEwVWkwUTE4WDB3MlBKcmRad1FHb0hDVXhtUkFsMy10V3RjZFBjek1UZ2sybzdJSjdWamIwdXdSaExleWF4dk10OFl3YjVycG5pZ0p5NV9aNmpRdERtMFFSYzk0OEtseENhTjhXTFB4dEdqeW03QUTSAcYBQVVfeXFMT2pNZFpURTRUem9DeUFFY3BaN3hLZ2tqR0h0QlJQQVVJVUttbWlOQl9wZXduZ3h4STQ4R2ZEbm1LTFBYVEZBSzB5ZzJJcGdiTm1SMm5fbFcyZTlJMkFITkJySWVwTVVkaV9OcDVJSHZBdTlnLS0yckt4cDlRNFpqSzYyNGg0WUpnWEh0Uk5pRDM0c1RrNEVmcl9jVVoyekdKSEFMY01FVE51MkFyZFdVczAzR3p0YWpULV9NRHhqNWIwSzNSQUFB?oc=5",
-        "published": "2026-11-21T16:43:41",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Regulación"
-      },
-      {
-        "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-        "link": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-        "published": "2026-11-21T16:00:00",
+        "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+        "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+        "published": "2026-11-28T21:15:00",
         "source": "theverge.com",
-        "summary": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
+        "summary": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "¿Quién regula la inteligencia artificial en los museos? El reto está en manos de las instituciones - Finestre sull'Arte",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYUhtNU1tWF9qeWtSNVJEa3d2aENJX08tclRJc3AyNWNKdElDX3pZQlh1N1lwSEZzMlBBQzZDQTBHc3g0NlViNzY4ODBfN3N3a3BRZkMtNEM1ejMzYVNyZ2I5eHZNa1BCY0dIZU42bVptUS0xQVFhLWtOd0J0MGgwVFU3VThVMzVSTWhHYkNlZkRHYjNUTnprTllBSXhQVUtrZ3hoeWt5WVFYWFp2QzY2RnVFTzYxUGEwUWpKeDlRcEJ6Mjl5MlVUeHk5MXhBdmZxV1JIdTdJVDZTc1U?oc=5",
-        "published": "2026-11-20T17:00:54",
-        "source": "news.google.com",
-        "summary": "Google News",
+        "title": "A tech girlie’s Black Friday guide to fabulous nails",
+        "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+        "published": "2026-11-28T20:15:00",
+        "source": "theverge.com",
+        "summary": "A tech girlie’s Black Friday guide to fabulous nails | The Verge Skip to main content The homepage The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo.",
         "category": "Regulación"
       },
       {
-        "title": "La Comisión Europea sufre un ciberataque con inteligencia artificial",
-        "link": "https://www.eldiario.es/tecnologia/comision-europea-sufre-ciberataque-inteligencia-artificial_1_13677689.html",
-        "published": "2026-11-19T15:23:02",
-        "source": "eldiario.es",
-        "summary": "La Comisión Europea sufre un ciberataque con inteligencia artificial Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
-        "category": "Regulación"
-      },
-      {
-        "title": "Un ciberataque con inteligencia artificial pone en jaque a la Comisión Europea - El Correo",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTkhOY0J4dFJLLWRLTDdYb3dIUTlVYVBrb2pCbFRvOTdRTW1VVVdBeEp0S05vRWtoTFdpbXA2bjFIS1ZLWmZ0eEs4ZUNVLWxMNjBZTlNTbkx6M0ppSk4tZjFPT1RiS05qeEVfazlEMnBINlp3N1FsaUdiaFhMUFBuSzJ5M01BRll4dVJDTUh3Qi1DbEVIeGpkWl81Tkp5Zlc0ZFJJaXc2b3V3RjYtU2xCVmx6Y1dOVDZwQ0gzbTBpeldNTlVtNUxfYXhBcGprTE3SAdQBQVVfeXFMTXlxQTNJdzV6QngxMDZRUXcyUzRkaHlqLS1LSUZIVjhJMHYzMEJIZ240MW1iaURrOTZPbVFsWWc5ZTVrN3NnRDBUd1FYR29ySGMwQXFudWZiWEJSQzZieGNBWWhEcjJkZ00ycTRGamROcDBHZlNqTm1mM00xcEt4RGpWcTFNWUtfX3FKNmRQSmZnbTNGMVlGaEc4QVFUVmR5S25FOWlNNEludEtVVEJHV0g2eWhNbkVLQmVSSkNJaE1zUjhITkhabVpVWHB3LVIxa25VOWw?oc=5",
-        "published": "2026-11-19T14:12:56",
+        "title": "La tecnológica europea SAP planea recortar al menos 10.000 empleos para adaptarse a la inteligencia artificial - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVTU0R0J6NFRDa19pYnNLNzJCNlc1cnFrZ1E4Zm5FeVAwOEp0bTdUeElFNUN1VExzWWREX2tNWlNzVWVpcGZIUEI0WUNpU3NtVU9reElUOVFEeUY4VmM0WHBYWjVQRGlpYVZIbWdGMUhaMUhsSU5vRkVoRGE3c0xIMXBIYVZ6Wmc?oc=5",
+        "published": "2026-11-27T12:22:52",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Regulación"
       }
     ],
-    "Investigación": [],
+    "Investigación": [
+      {
+        "title": "Archivo abierto en arXiv para ciencia e IA - Gobierno de Canarias",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFhPd21MemJBQVRNdVJ2elFoNkRSTjFFajJ3SVRyN1JqZzZOQ0cyTWZlTDNBQ2w1cHBUd0k5RDBKdVlnNHplSGxKelUtSFZRRVJrZUVmWlZUcGU2ZHQ1alVVQ25lUWo1Z2JVYW1oakF3VE5KWm9UOVdwcmJPZTVQOElHWXhDOUQ0Qmh4bEttZEY1OWFRQ3cwS1FhcWN3cl9zRHctLXNiUQ?oc=5",
+        "published": "2026-11-28T15:45:46",
+        "source": "news.google.com",
+        "summary": "Google News",
+        "category": "Investigación"
+      }
+    ],
     "Seguridad": [
       {
-        "title": "Mi IA está ligando con la tuya: los 'bots' toman el relevo en las aplicaciones de citas - El Periódico",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZi1nNVdMMU1CdXFjU0tfUm1aZjk2ODNJNU1OdlhSdG9Ua3JXdWlLOC1SaExpcG13V0QwdGkwbGxsa2YxbFdIWV81Q2g4eWZZUncyeW1XaW81Q2hRMEZMak5VbVVneS1RWFNVSmVqS1QwdWpLR2hhYUFtdmhrdk9HM3lvQThROHlfQ1JNRTBpZml5bXZUZnR1VDRqMC1PS1huVERVUjdGWmlXbi1YbV9aYzRWdGowQ2ZhcnQzU2RKRFNKdVJLV2RUekZHb0s5Y0xV0gHQAUFVX3lxTFBGRU9rVW0tUUpqd1hoOTh2THFVSUU4eDR0eEhUSlhqcXpIU19WVVQ5OUJ2cWpYV2Y5a2tLQTdNYUE0N1dCNHdKVUhHdUlsZUFaX19TRlRDb19qX0NIbjNrX200alk3ckFQTlhHcnlocEFINFRuNTFhZlJ5a3BvcDJraVhjN1AwSnRYSnJpSmhSRFZKMzV4WU5ZS1JqWTZIclpyYURhdk84bUQ0QkRGaXk0TGhJTjkxUE5ERVJUZW9FSmVDeTV5VG9QVmJVVnpJb1c?oc=5",
-        "published": "2026-11-22T05:01:25",
+        "title": "Humanizar el mundo obrero ante el riesgo de sustitución de lo humano en la era de la inteligencia artificial - Noticias Obreras",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa0htMVZzQWdnNnFSTE85UGFiZWoxR1B1bzR1WmZsOEVxMnNNLTltS1EyTDhDQTgxMG04QUlMNFZ3UXlWRjVETWNLTmYtdEFrYnpUNDUwZ2szLWdCdjVyTWlSLTJCRlJvUTRUTHJ2c3pZVDYxaHUzeFNiV0JEMzlfU3JINlpBUEtDYkhjODZzaTRJbENMSXBWTG9lYWNNRHJjRzRtWHpOVkhyRDBWak0zanY2bTVqdzdZZHZFYml6M1hhb3lTd1VHSk9fZW1YODh0UTZER25QYkdzRHgz?oc=5",
+        "published": "2026-11-29T07:00:31",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Seguridad"
       },
       {
-        "title": "Inteligencia artificial explicable (xAI) en la industria de defensa: por qué la inteligencia artificial clásica puede ser insuficiente para el apoyo a la decisión en entornos de alto riesgo - Defensa.com",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVQtRXN2T29qY2Z3Ym50N19hVE9Vc19LdlE2X0dWX1JLbVNxQURXc3FWX0IxclhDT3B5U2VIRUlmMzhKX0JQajlmelZuRTdlVVdCcXU0Q3FMSklJOV9SRFZoMGNqWGl4X01LcExiUDFFOWxtVS1pSEZtaG9tWFUxdzg0UnF1ZUppWlpNR2JWSGp4T1E3TzdvRkV4MXJFWkU3?oc=5",
-        "published": "2026-11-22T03:40:00",
+        "title": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
+        "link": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
+        "published": "2026-11-28T09:30:31",
+        "source": "xataka.com",
+        "summary": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos Webedia Xataka Suscríbete a Secciones Cargando... Es algo que los fabricantes siempre han controlado con celo, pero la inteligencia artificial está facilitando destriparlo. Ocurre en muchos terrenos, como el de la ciberseguridad donde se están encontrando fallos en software ( también aprovechando esos fallos ), en videojuegos para disparar lo que se conoce como recompilaciones ( como llevar 'GTA VI' a PC ).",
+        "category": "Seguridad"
+      },
+      {
+        "title": "Deepfakes: utilizar la imagen o la voz de otra persona con inteligencia artificial puede tener consecuencias legales - Law & Trends",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSlNpR0RCVzZZeWJ6cFpUUTZvSnZpbWprT0s4ejZFOVBpTmsyVmVZOHVWYk5ibDhOc1pOUG5vRjJBSVVNMFR5TE1Wa1BnNVE3akRtU0tBS3BqRGlWY1pvMGZPZmVZWUwyS3pVdzBjZlpRSURXMkw0ZWcyc1g2dUpKeUxacVhHSlR0YkVCa1lIeUluUjNDRW1tNHRqRXpnRGFxV1BxU2llczhkVWRlS09JVXVYYV90ZDVSV2Q1NjJPWTMxMWQ4Wm5LMURlby1qQ1l6ZjBRQ2tfWnZEX1RjbVpCcG5uOU8xZXFFMjMteDZ2UG8yTmtFQ2VZ?oc=5",
+        "published": "2026-11-27T23:36:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Seguridad"
       },
       {
-        "title": "La histórica salida a Bolsa de Anthropic añade más riesgo al ecosistema de financiación circular de la IA - EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHJsWTNPRmhET2t2S2RKZUlwbS1fa0JJOURLa3ZoUl8yWllGdl93RkJKQVA2cmUteU4tdUtLWUlOTjE5NEdpVUVqaHR6WXdva3psT1RIMkplX0pFeWM0Z2REMFczaWNlMWMybXRWM2hMOHFHakEyY3dOVVlidDVWcWs3RkV2V1ptczZzMGlwTVFlSWNvQzdETzNFYzZqSzNRTGhnR0FPZmZ0RWI3UTMzSlNHazk5cWU0MXExNGxUdlU2Z0FOMXRTbjdOdkhjWUxDV3ZCUUFZby1OaVk?oc=5",
-        "published": "2026-11-21T09:30:00",
+        "title": "La inteligencia artificial, principal aliada del aumento del 45% de ciberataques graves en España: \"Hay todo un tejido empresarial del crimen\" - 101TV",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSHQ4cUk5MnNMUFJ6TXc0R2FqZzUySlM1aXdMMXkyQjBfVnMtcWhjYXRDSVdsdlpWYlFWSlFsSnpZbzVIa3RXNkY2RjVLR0hPQjJmR1BxSzhsWEQteUFiXzdkTHBRdlE4dXJEVzdzMXc3eEk3SlBTOW9URVhRN1E3Ymt6bzBURm94UU1TMjJ5RHJ1Ml9qdnZTZC16cEt1WU1MLVJjYkNlUzhjOHB4S01jWTMweE9ZemdubGpIZGV0UGJoYTZPTW1hOVNQcU1qNXNyQTJMY29RMExaRWtqNXhYR0xOYXhjdUwzMzdjMGRBdG1OaVBkTHJrejl3?oc=5",
+        "published": "2026-11-24T23:02:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Seguridad"
       },
       {
-        "title": "The AI Hype Index: AI is everywhere",
-        "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-        "published": "2026-11-18T14:42:44",
-        "source": "technologyreview.com",
-        "summary": "You go to the movies and see Sam Altman being played with nauseating intensity by Andrew Garfield, and go back home to find that Elon Musk has released a Grok-fied version of The Odyssey . Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms.",
-        "category": "Seguridad"
-      },
-      {
-        "title": "Inteligencia artificial para la salud: una nueva publicación de la OPS analiza las oportunidades y los riesgos del aprendizaje por refuerzo - Pan American Health Organization (PAHO)",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkk2ZU9FWGoweHk1bksxckxkanlmVGxGNGZKUmdYS29oemE4Q3pXRjRaQzZSd2FnakFfekstUXlPemN6cFN2MFdGendxYnRuVl90NWdidHRHbXVfOVZicE15R2ozdHpGQUFzTy1MSURwV2pvZzhJaWVJWkZ1b0FSYU9PclNYQ1NVMG9sYlJhbmRocTJfMWlzX2xNMDFHUnBMYmFqUVlKekJiT1k2bVBJSDkyMGVlODRqSGFGdFBybw?oc=5",
-        "published": "2026-11-20T15:48:33",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Seguridad"
-      },
-      {
-        "title": "Renfe urge a sus clientes a cambiar las contraseñas tras un ciberataque que pudo robar también DNIs e historial de viajes",
-        "link": "https://www.eldiario.es/tecnologia/renfe-urge-clientes-cambiar-contrasenas-ciberataque-pudo-robar-dnis-e-historial-viajes_1_13680581.html",
-        "published": "2026-11-20T13:20:31",
+        "title": "Un ciberataque con IA a Quirónsalud roba correos de pacientes de la sanidad pública",
+        "link": "https://www.eldiario.es/tecnologia/ciberataque-ia-quironsalud-roba-correos-pacientes-sanidad-publica_1_13689349.html",
+        "published": "2026-11-24T13:43:55",
         "source": "eldiario.es",
-        "summary": "Renfe urge a sus clientes a cambiar las contraseñas tras un ciberataque que pudo robar también DNIs e historial de viajes Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
+        "summary": "Un ciberataque con IA a Quirónsalud roba correos de pacientes de la sanidad pública Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
         "category": "Seguridad"
       },
       {
-        "title": "Los avances de Anthropic en inteligencia artificial reavivan los temores sobre la seguridad - Expansión",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNFJPRGwyR3F1dXpJbVlaSkI0Mk9yUFhGeElEVktwTTZ6MDNkb18xWXZuRmUwZjNvVnJYRjdHejl3cnoteVlfSkQ4WEFDQ1VUa0ZVWUJXR1JHb1I0Rjl6WUFOOEgybWhxYjZuSldjNE5CcWYzdUZrYkpjVTBGN2xxeFpvTkpNVGhuSjU2V296UWtwR0dFLXVCSHVyQklwdmUtTnBLSmpFWHA3elZvOXBvZXl2WWM5UFFWdXV1ZVhSZkpWVW90Sy1xQlZsNmN6T0F4cDNqOXF6N3bSAdgBQVVfeXFMUGFIeS0wRjg3Wm9jX3pGUlhfWFdTLW9CMXlfNDh4MndBenA5MlJzSUp6eExkRm5TbE0xdTgxdTNPV09PaG1ZMGU3VlJOUGEyek94WV83OHNEVWN0aWJ5TkctalhuNC1oWUtEbmJIMmFmMHdyMEFKc1pmV3JHekFYeHBxaVQyZHMzWUxLaGFycVNlZlhvUm93VmdPTl9ta3VJa0NmRFdvYXcyZzNtR3hIVjRXZ0lvVE1fTTluNTAwQWw3VTBpc0ZGNEJVbVNheHdwR0JKaDAtY0t6?oc=5",
-        "published": "2026-11-19T17:10:34",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Seguridad"
-      },
-      {
-        "title": "La inteligencia artificial pone en riesgo hasta 55.000 empleos en una década en los grandes bancos españoles - Cinco Días",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWVZwTmN6ZU56S0s3bjc4a3hfR0RmVmR2ZTVJRXduTjh5UGZ1QldkR3JQRldWRWdKaEQtdDhTN2Q2em1TRjAtcTljWnR2cFJ0SXVTbEllYmZ1Z0VrVFZHeTI5TWJkakRITlpya0Y4dFRCNHFRQ3RmTkMwNUVLdUd2UzItLWoyd0pvVnFZNEx4RURZX2NXaktsaHh4cFdyZGVaaGNlNnA3UlNfeGJqTU1oUXhBTVljMGJvdVJFc1FxdEw5RHFIdjBXdjRucHliQW14WGFyeGxmZG1SWThZUGxPNlZienV6RVJfWl9vYTQxbnFodVl50gGIAkFVX3lxTFAyWjF3THdhbGR5QXpXYVBXZklEMElSTTROWnAydmF2TjVwSHdFZEhfdmYyWnNWajZEY25EMG5sWWtRU3VGU2JHZ3RpbmV0VmMwX3d4a1k4U2pPeW41MkRVYUhoSllNbzFfclZCNlVDMXVuOHVQU3lJYWJpcFQ3YVJCazlFSW5XQVRDU0pOcFY4dHZPQ0RYM3dvSGtPbDE4Z2VWdmxIbW1MQmtmQ2RydFJCZ0xrT2t2WjlwQU03WGdwMVlCXzdFVUhaUFI3dXlqTWpRX1VvREhuTWVJOVVEVUEyNDVmSjkyUFBkRnpWa1h0QUVuWTRyelpsOWJkV3NBZkxobWFEQVhOZA?oc=5",
-        "published": "2026-11-16T04:15:00",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Seguridad"
-      },
-      {
-        "title": "Un ciberataque obligó a desconectar sistemas de Salvamento Marítimo en plena crisis migratoria",
-        "link": "https://www.eldiario.es/tecnologia/ciberataque-obligo-desconectar-sistemas-salvamento-maritimo-plena-crisis-migratoria_1_13651742.html",
-        "published": "2026-11-15T20:56:44",
+        "title": "Ciberataques, IA y teorías de la conspiración: ¿qué está causando los colapsos informáticos?",
+        "link": "https://www.eldiario.es/tecnologia/ciberataques-boom-ia-teorias-conspiracion-esconde-detras-colapso-sistemas-mundo_1_13684598.html",
+        "published": "2026-11-22T17:54:59",
         "source": "eldiario.es",
-        "summary": "Un ciberataque obligó a desconectar sistemas de Salvamento Marítimo en plena crisis migratoria Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
+        "summary": "Ciberataques, IA y teorías de la conspiración: ¿qué está causando los colapsos informáticos? Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
         "category": "Seguridad"
       }
     ],
     "Hardware": [
       {
-        "title": "Un analista advierte que la burbuja de la inteligencia artificial está por estallar mientras el S&P500 se desploma - Bitfinanzas",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdl83LW1DUTlvUjJYMWtZZkZfbmJsTW93cndSQUhoQWQ4TkFWYXh5ZXl0eHNQR3QySDdBNlFRbkt1XzNzS05YcU5MazRaWk1DZGFmMG1IYzRqRXM5eU85a1Zpel8yZDBjMGthb2d1N0NsWTJHR1F5NXdMbjh4ZEtjXzhXcw?oc=5",
-        "published": "2026-11-22T15:31:04",
+        "title": "La Inteligencia Artificial acelera la ‘sextorsión’ en Canarias a menores en las redes digitales - La Provincia",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQ2RmTGwyektHR3N5RUM4bzROUFhUbnRZQXd2QTREMElwbWUxTnJSQTl0eEFET1Q2SWdTZWVoVENmSC0zcURVT1ltN3owbzVFbTI1cmxsVmkybTNOWFdVNS1YXzI3c0lRVFRPMkhOZHBpZExrdmMxTFR0NFJic1NsT0lpWERTX0Npb00zQlhRbDdPYk1iZFoxSWRLWmh6OXJRdFBWY0dnY2RRTWt2YjlBZ3pObmJRdWFXdGZ1bTFvQndKeEtWTEowR2taUXd0Nkd0aGVkeFJ5MVNfMXpadHdSQ2h0YmxFTXZXZHhkLWxGZV9EekQyMkJDRjRGMzRfYm40d0RaRUpmOG96aXdkY1I1bTQtWHrSAZoCQVVfeXFMTzNQb0pkQXdPdWRMN1BTUjJjejE0OE1qMU5CVVpWemVNbEhqSUFsbXFQenpVNUc5SnZLTURIOFRxOEhvSVVwNmV5TnllOEtVcDZVNWJudVpDZmVHMVVJUXlzZ0Nrd0hPSEFoa1dXdTVaY2huY0N6YWIzcUdFWFh6LXk5SXZrQ1Rfd2ZERmZFX0lTRjAtZTU0WVBXTGFHS05qQmZ2b3c0S2RnRTBfNWc4bDdwZGd4T0hheERyQnhpajZsSWNjN2xLb2hTN2pkM2hDWndoRWJHbnNQczlBWW1ydGNETVd2UnRDaEF4RGZNMHFaVUl3UXBiS2hkSXBFWkoxM19nQVdkU1p1VHB2c1duazF4VUc3NUFwRGZR?oc=5",
+        "published": "2026-11-29T12:27:47",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "Las seis tecnologías que marcarán la próxima década: de la inteligencia artificial a la computación cuántica - Forbes España",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXdWUGNCbE1UTGlwZ0JwLTczYkhPOW1IVTAwSVk5MUR3Y2dtOFdvTUs0TExoZDBfRU1pZ21UZllZQ25Xc0ZaNGd4ZWh3OEF6WUVyS0RzMWVCN2J1MXhUcWVaR3FRM3o3V2xnYUs3V0N4LTgwSDRKRHRPTWducUttVXVzcjJ2TkNacUN0ZW15TWpxQzdfRk9qdGlvUGw2TVNXUGRQVDhRbHdzZlFDczhLaGZYZVhUektobEsxeHAwazVUY2hUWEprVjcwNzRkSVY1bXlUX082azJhSWpSMEE?oc=5",
-        "published": "2026-11-22T15:23:07",
+        "title": "El miedo a la inteligencia artificial se instala en las oficinas españolas: más del 60% de los trabajadores ve su puesto en peligro - MARCA",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEE4NnFEMFh4QldNb0lidzNDZU10U0phc1pwT3ptcmpUTTZBLXdEMWFRTS0wQ2lUbVNQZVR1dXlHaVVpRUtNRjIwS2h5bVFYSVBnSDdpcjU1VkxaSEZVNlJNRkZzNjExdG9kMDAxODN1QjdBX0Q4VmZFTTh3dTI0a2lZM0FSMG5vWEFFbmE3bnp0QVQwRExLekhfQzZIYl9UX0lFb3dBZ2VMNHJyLS1INk1ya3RxRHJBWlFPODY5Nm1vSndmd2FWSFVtMk9TYXhaZUM4SWlQVG1Td2NlUnFfMFRB0gHiAUFVX3lxTE1sQTg2cUQwWHhCV01vSWJ3M0NlTXRTSmFzWnBPem1yalRNNkEtd0QxYVFNLTBDaVRtU1BlVHV1eUdpVWlFS01GMjBLaHltUVhJUGdIN2lyNTVWTFpIRlU2Uk1GRnM2MTF0b2QwMDE4M3VCN0FfRDhWZkVNOHd1MjRraVkzQVIwbm9YQUVuYTduenRBVDBETEt6SF9DNkhiX1RfSUVvd0FnZUw0cnItLUg2TXJrdHFEckFaUU84Njk2bW9Kd2Z3YVZIVW0yT1NheFplQzhJaVBUbVN3Y2VScV8wVEE?oc=5",
+        "published": "2026-11-29T11:53:11",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La inteligencia artificial salta de la tecnología a la política y se convierte en arma electoral para el 29-N - El Economista",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeE5BY0lrOVAyRjk5YmlreGh2SG41RmlkTHJTUVBIQmpCQWZWeUh3M0JkTXcyWjQ4V1NIdFN3SHBmaWtaSjdQTV9fb0V5YlJqYnEtcjd3TVlMa1RNTmwxWTExdVZjRmdqSEdWZjFLbGlaMkFZdWhqbU0tMkJzeXo3emJ2M3hpMEZOVXRiUDRSN09ZUHJ4MnlDQ3NhQVFRTjd6YXRaMHkwNEtCLVpmaWJLd0FXbGk3UWl0SnV6eHJkQkNfZEs4bjVYdXJaVDJvSDRMRk9rcWV6VlNOUE85Zy1xQ2VPSjZJYnZ6Ym93TTJhNEZCbWZLRmF6d2lRbDJ2S2dNaFhRcVh1QQ?oc=5",
-        "published": "2026-11-22T14:55:36",
+        "title": "La inteligencia artificial más inteligente podría ser la que nos deje en paz - Enrique Dans",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOEpWQjk5a2NBVThTeDJHSUFGemN0ek1BbG5nLXVYeWtudFhDWm5uZE9EU283aFlrV244VW9nWGs2RERxUWhRWi1EMlNTa0JFSVVZaVVablpQaEQ1cjZjVzY5Q3hudGFfUmIwNVBVZlpZLU9tRXFqbnMzVS1DaUpIamVtcXBkMG53TWNrblFJb01LVW95ekluQ3V6YjI0U0RmOEdUb1RoOERDSmVmYVNTbW8xRUg4Q1Ro?oc=5",
+        "published": "2026-11-29T11:48:45",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La futura IA de Apple o la tentación de entregar nuestra libertad a la inteligencia artificial - La Razón",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR25LcmZBWmtFejQ3ZjdyOTNUVEI5cGk2b1ZmMUlqT1FJSGRnMmQwODN0UVFiUWtnTy1YT1VlSGs1ZFRWNHA3NmFDUktzUG1oWDRvWUNaRWxwZVd1UUlET2tzX2dKa0ZTSGlZZFZLWXdwX0IyMWt5OGJrUDRsOUFvRzNoVmZFd3Z5Nm5hVTlwVVdXQVFqTlNmcG9nYzdFb2l1YzdOWHJOTE1aQ1dKTHVrd1dqZ0t5QXRjaWEzcDVDOTJHUGl4VmlXN2tkaFpkSHJzbHA5SnZIam9uVjJM0gHwAUFVX3lxTFBmWEd6TElIVHRSTm1OeTJfeE81dXIyeUxFbmNFbUczOHg3dERiSVZJLW1lajhrOWVhZjhwZUVRaW56dFlrNlNZRDEyQUVUNnpBdDdySmZ0MW9sUm5vclp2Z3FKalFxcWdkaGE5dUM0eHdBTVNzMUtuVjFlSmtIcFJVclVvMEVLRkVoSHJ4YzNpZ3FITHIxMFhjNXVOR0NaelFVb1NIX3pPRE1FQUJwVkJhblRTd09iNHdFWDVqVjdnY0ZPM2JVcDlhTHg0NGg2MTBCTl9hSEVzZ3NZS2ZoOGlJT09BOHY4ZTg5SGxfUkNEWg?oc=5",
-        "published": "2026-11-22T14:00:41",
+        "title": "Polonia confía a Palantir la inteligencia artificial de su Ejército mientras España busca sustituirla por tecnología propia - El Conciso",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVFkblBNSGpST3ExeVpYdEF6OC1PWEIybUJJZUk4eVY0ZVpZT0hoYkJ4RFhManp5NDBaUDh3amdyUFZXeWotVWY5NUtsWllLWm83NUZ3TWZWeWMwQlNsTk5pNnV0THlNdXlpb2haZGV1LUVCb1J3OUlnM2Zrak0wT3ZhVjdZX1hSVWFwN1dJMklydGN0MVpqdtIBngFBVV95cUxNc0ZINEJoODhad0l5aE5Gc1MtWXdpZHBqNzJKWVhqOTNoMmFMY09ZUHV0S3AyWHh5ekdMbnVPZHBjN1NYZksxVWJHWlpxT2NWRFdaMlFHQjd2eGRiWkRoaFZtQmVPX0dqWEpkSlpmZEpJbUpGVGZRY2ZNS0NyVGtQcW5lMzExMUdWcHNHUW1STFQ0WWFlUUpyb1NCOHBiZw?oc=5",
+        "published": "2026-11-29T10:48:25",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "Una inteligencia artificial mata a una persona. ¿A quién condenarías? Valladolid te convierte en jurado de un juicio imposible - Asturias Mundial",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkVoeDVsVnBxQmFIYkoycG5tS2ZPNmhpQm1GS2FWeWg4WlFQWEhXRFBuYklqTmk1ZEM4WWdZTVFyTG15UVVSbGRCMi05WFA2WXJHZzhiTWZ6SkZpTzA4Z0pBV0FrZmZlV0kwc3M3Rkkxb3ExYmRRakRmenJCbVU2VEhjempNRWVoY1Z4TVZSSjlWNnNfSTdjYy1HcWF4bUs4bF9tYnotSEUxMmxBckdqdEFGUU9UcjlsamhDUnBObm1pVUhaMW85bG9qcTM3eUhLZ2FZUXpxLTFyc0VZNE4tZnNiZTZyeVhFT3c?oc=5",
-        "published": "2026-11-22T11:28:29",
+        "title": "La inversión mundial en inteligencia artificial sanitaria supera los 16.000 millones de euros en 2025 - navarra información",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSHo1WF9wNmNKaU9rWW84cHY3Y3J6RXJFa2V4b2NnTlpRbGc1RFFsTGVXUmsxT1FKQWh0VDBGODNvNUF2Q25uempWWEJPXzhydmdVTmFXQzhQLXZSQTZhaXRyMkpuR05tbjhyeDJZN3FXYlM4OVZZOTNzYW04TkxWRFpHbWNCNDllMWt3U1FKVEE5dV82S2VwR1RyY1BfX1Mxa3NRRWx1cUtzWlg3LS0wdnFaQWV6SHUxYm9jMkFRdWJsenl0aF95dUxTMFNRa04yUkoyYVJCdXlsM3IxbDhsTA?oc=5",
+        "published": "2026-11-29T08:56:25",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "El campus de Cuenca conmemora el 25N con unas jornadas sobre inteligencia artificial y violencia contra las mujeres - Enciende Cuenca Noticias",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTnQtVTlRUHFCS1JsU2xVQmxyS1k1aUdMbWZITVI1RXBudTN4QlNmMmxBWUE3dDUtN2ZzOTFrZDVCRDdBQXgyYXJHbXVDUFJqZ3Rkb1FCY1h5LVItbk1fcVRsdC04N1lyVE9RVlB0WnU1d2NDRWJJcnZFQ0Y4eXUxT1AyWXYyUUR5NGNZdVZ5QnVBTE1ueHZHOFFYWlYtd1RVSm5TS003Rk81Yk94Tm1oV2o0dmhSTnFFZ3FUM0Jzb253RWdIajF2Q3NUNmtfRTFxQXJhMnBLZ2pBanlENTJkVDBzUkQzTTlocFpOMk5Mcw?oc=5",
-        "published": "2026-11-22T11:19:52",
+        "title": "Estonia lleva la inteligencia artificial a las aulas para enseñar a pensar, no para dar respuestas - Educación 3.0",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnE0d01nVzJvNnotUGt6cmpIRVBjZUtkVFFMMmViME16UHVlSHRORnBYclhoZ1ltVXEydm4xRGY2cFNXLWhhN2hyTXVxcFdTdEZiZjZTemdjVE1ZandJZXJfMTEteU1vZzhHRG5rT2JZNDZKcVNEWHRXZ2ZvZVNFdkUyVTJZNWtxUi1qOGx1b09YSXBYME42Y0FxdVRGTDQ?oc=5",
+        "published": "2026-11-29T08:00:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "Vox propone rebajar impuestos y trabas burocráticas para impulsar la inteligencia artificial en Granada - Ideal",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFQ1Zms2NlNDc1RJc2pNRkxWMjY3OFozTFBNeER0MW9VQjhtc3lrNjA3YkdNUlAydU5naDBLbVFHMTVQMF9DYzlYVFJqd0JSNGVkMU1zTld6WlpWOThuYkx6WWZVeTJHYVZnN2xNSGNYTjFEUFhJSzVHMFBGYnFVR29XV1NPRC1Pc09UcHoxY1JodUU4bXRwTVEtM0V2ckFSWGRaTEdIX1VUNE15QTBLNEJJY2pvSF81WHY0R2lQTy1FYjNmNk9nSHVLc9IB0AFBVV95cUxNVFoyZHE0UFpWWW1kZlFGbUY4b1RJaUJtUFk2VGlBaTBDN3UxWW1oeDEwaF9yRVRYTWxkN2RjbUlhNjgwdWp2bHZZdnpkeXU2NzNXN3FLRUZoOWdXOHpRUHo2SzZnUWltaWFpWFRWS0hQZkNod2g2cUx6QzdzQnh5c2VVM2RRYW5nV2lJd0lMUUVyUE83U0lib2dqYXRhOHE0U0xtamp5cEFORkwwTGRBMXctTGJSa19ITlFVa1E2SzRyS0VEM05YbmxWVzZBb29q?oc=5",
-        "published": "2026-11-22T10:45:38",
+        "title": "La inteligencia artificial ya clona a los muertos: el oscuro negocio que se aprovecha del duelo - COPE",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaWd3aWplMFlOOHR1SVMzdHBUZVFHcVFmTTZEZDVzQ3hlMXJzMllQT1Q0UU5zODU3TVYtckdGeTlHVUZwV2xzTHpsaVFuNTl4Q3Vjbm02V0l4RlhSR1p5cGNuMHZ6MWlkLVYyY3c4aVNsWERSMkgyRkJ6SF9ELU1YTFRpSlgxVXBIUmdHNm1pdTI4TmMzUThiN1RnSVg0R21aNWVEZGstRVF0NE9UQUNxZTA1VkNLYnJrU2RPMlJmNHhXN25qWTV2cWhIMk1YY1dFZllfUDA4eW1DdzVCNUJFY2cwT00ybXRkSVVNWl9uVVVXSmszQ05hRjVVaTDSAYICQVVfeXFMUDdsVHkwVkEtZzNIVGdMSVRIblJ2SGVPZEFXX3BsWDFqWjh6RnVSTTlnLVVRTy12ZHh2eWhsSVF5WURkMVowZGJYaE5xTlcybC1oMm91S2tzS2NmalBUVlNDTGc1SDZPUlpPRXBicEk3SnN1c3d4S1V6V0N3NjRFeU1wQzlCSlU0cnpSVzZWbTlPcDVVVGMzYjcwWjVhTUlBbXNwQjI2WUhTdXgxVXYydGU4RU43YTg1ZFprOURYZjZiMFdwa2JRMFRvT1E5ZG9yTDlXLWNmVDlXbDhIUTFKblhNMVJra1ZONU1lMW5DS09POG5qanRfakFkM1hkN0VnUDR3?oc=5",
+        "published": "2026-11-29T07:45:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "VOX apuesta por impulsar la inteligencia artificial en Granada para generar oportunidades, atraer inversiones y retener el talento joven - VOX España",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbUZ2N3hXR1lYR3Vyb0hONDc0bU9tUTJMUF9QczRNS241bUZfeDNNSjJ5ZVEyRVk1UHRVMGdXeXBZMDRkM1R6SnNpNTNHOGFLcGQ2UnhYNUROd2NtYWEwTVNRQUJiTklSVTRWWHQ3QU5xY3otcXB2enFNLXhERjhsSXpHRHpZT1pvNDFUaFJvM19BWDZaRmNCWVUzbkRsZHR4LXFSN0tkclVuc3BOM09lX3Nfb0hSQ1h1SzBfR2ZTTmxmU2VHNS1kcU05ZUhscnUwUVBWNXZ4MV8wWmdDdlpZMFFpUEVManhRbVZPNk56U00wOGc5QlVCX0R2cTY1R25XX1o4TTR2c9IBjAJBVV95cUxQWnlaVUszZjNOczVRQTFEczhJUERnRE1CLWRDb1pCaWJ3aWM1Y1d6b3huMlJBVW1jalNPZGx1Um5WRDhPcDlNc1NnREZ2bE5FeW15YjFYQ0RjSGctU01BZXdDbmozN3RTeTVZQzlhZVh6S2NGYzREMFN5QmJVN3BRNjlVWWNwamdQS1NpMXczdFZsTEhEbUc3SFNqZjBUNVdXYkR3cVJGeldpUHJsTHF6bks0ZU1ySjd4c2V3d2tROWpNNTJiSG83Vnl1dTV2ekkyLWZULVloMElGUC1kc1BmVUYwTmRJYWduS2hQTHhVN1dROHUtejh0clptYWZKT0lFQWlJR29uYnV4dTdi?oc=5",
-        "published": "2026-11-22T10:19:18",
+        "title": "Inteligencia artificial y ecografía: la tecnología que \"mapea\" el rostro antes de un lifting - ConSalud",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkRQOE9SZmtrWW9iNU1iRWhkc3hFNWxNbHdXZDVvdS1lcmRfcm1hOWNGbXVEdU1vSTVWd3hSWjlnUFBjdTYweVQycE1ZSmFJZHlTQUdSOS1BUXpGQ1lkdllUcF80TmpjVkM5S2FBTTZkdXBEQ3RUczVZZ01raTFUSzJpWTA5NkMtLVpUQnd5Uy16czAyUWgzdG9UcXJBZG5zVWpPeTFwWldKeDRlSE4xdVc4RGY5elF3czZhS1NFX0lQcldHT1d4TWlCOTQ5N3c?oc=5",
+        "published": "2026-11-29T07:30:02",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La inteligencia artificial y el liderazgo marcan la evolución de la farmacia hospitalaria - iSanidad",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pTQkN3VWd2V2ZOZDJVNW5FMFNxQmQwd2VpVmVXYmRzOGZjR1JDYlZOUUlRbFNuaWdELUhzRFhRMlpvejJUSmdpRlp5NzRDRjVla1oxV0FkV0VMNFVjU0hKdjdRSmUxaDRhanJOa3JqcmxDazRDSEtKX0hYcW04MUk0bmNqRjZQZ1NzQmpXUGtLR01jSzBRWjFNT0xNUGZLS3MxNmJGNWRQS3RVYklObkUwNWVvMm5hSlE?oc=5",
-        "published": "2026-11-22T10:01:29",
+        "title": "La Crónica explora cómo la inteligencia artificial está transformando el cine, la televisión y las redes sociales - Levante-EMV",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdTdtSFZFRlJZY2kzYWpnN0p1anBlYWY2bEFkZ2ExWlhJSU8xbkVJUndENllmMWpsUEQ4QXFGb1BVbnY1WFNSMWF4UXdKak1mUko5SHgxOUlBOFhpZmNNOFNVdTQ5MW1VZGlDLUQ2QkhBZVFIWHB3dmVfRXl4SHhoYVNhQWFCbzFoXzRaaDlXR2EzSl9JTzRQNVJvNmhWd3EzVDlyaWRBYUltM1Z3QXFieWRyRTdnb2FSejJwZjdpRkhYcWfSAcgBQVVfeXFMT19NWVM4TG8wQ1RTZlF4VHNNZHhmVXVTTFhtVE8xMi10NkhKQ2Z0eE93bFBjUFZjLUUxT0FrdjVKcnQ3Q254VXJjc0RwaGdka19vRmhTYjBIRjR5NEpqcTByaDhDWUp1Wk8yWGNLZUduM0pYYW1veUxMdUUyRWxFY21zbjlZUnIwdHdNWTBYVHgyRVJZbDlycEMzLUVQWFdhNkZXWDRhOUxLNXRSQ0dsWGFMUHNsLUQyd2Zwc1UyVVIxZV8yNTN1UVU?oc=5",
+        "published": "2026-11-29T07:01:09",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La inteligencia artificial se abre paso en los pueblos de Castilla y León - ABC",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1BMT2VlSEVuQ2NMT2t2R1NJaEhVal9VYkFkSzdsTWNFYlpsaUMyLVFNTDcyamZTN1JzekMtNUNjQjJuRHpIdnVtVkJYZ1cyWGJfZWo5ZXZseEg3dGR0RDljYnlqbnVsZk1YT0pJaHQ2bmZuZzQ2R2ctRklYczNWNkE3OExpRHBuWHlmSFhjNjUwZHYwUDJFdzcwM0diN19pdFlfVHNxX0NGbC1HQnMtelJoVGlGbzBVNnfSAb8BQVVfeXFMUDJHbmFnS2pHREtwRHR2SUZ5RDlKSjdGZDFKeWQ4YzNkaXBmWVZQTURRRS1ZUXgwQ2NKRnNqaUp5NTMtWG1samlYaEt4TWxCaE5SYWpPQTlwNXlYU2Rzd3R5cHFBVTMxek5MS214VXcyamYtXzIxV3BGUktPWDdJTTZfWnFhekNBdzlkXzBScDRiQTZISDl0ajBZZDUxNjBMYXlJc0NjOGlJTnNoYWpmdjdvemNBMUYwNzdHZFRHYUE?oc=5",
-        "published": "2026-11-22T09:40:06",
+        "title": "Andalucía abandera el proyecto europeo de Inteligencia Artificial para simplificar los trámites públicos - ABC",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0REUE5ILWJpQXJra3NUY2VtQXhRWXpxUlhvczlMSElTVkRfUktfNUhiV2ViMFp4cEhQNFpWS3E3N0dUeVZrdERTYlpJNC05dzA5Zmt5NnlsVHFpTjQ5RldXUkJwcFlwaG9pN3A1UVNSNHpSRTVKRVNhRzdhTWVrNXdNQmY3RXdOVnVaWnRmMkx4NXdYRjBOLWVqWDBZTnBrbkt0V042d05CTFBwcTZHZjlZa2gzR1JUVFJqSzdwMmlmblJJRWNUSU1oMNIB0AFBVV95cUxPM19NbExoVTJUQlBWZXFBT3QzcVZFWHhjYXhnVXg0d1FSbnRvSmRmU0pGdExRNDduZGl4LVliSk9TUzBmY1RPRDJpQmw3aWFsc0JadXp1enFBZWZvRnhyZ2I0WHg4NXdxeUFkNjBNekU2dXo2N3lXRzlFX1pDSVcxckRfdExmMU1fSVU0Nng0MGRzb2RobHFxQVhTbkF0SGdtb3F3NzJDeTlLS3poS1QtUUpBQUctTmJsWTVlRHlQZEFzdTNRUGRmc0NVSWo4bVFh?oc=5",
+        "published": "2026-11-29T06:32:51",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "Daniel Medina, pionero en rastrear los minerales de Colombia con inteligencia artificial - EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHo0Y1dlTVdpaEFVcWotYmNTY0dFWE1acGl4TS1XbU9xbEliREpyLThXZVRVOWpWc0dsNm5mQTFPN1JTSTVfekl6cnVkbXRuRUZiWEFYd0FQX25PNjh2ODBQMDlMVlA5bjY5ZHA5OUVSeWpicTNhLVpIcWM0dFdac0pOem1KaGFnTEVYQUhPRzVCbDJrTFFDUkcxWDYxbFVDYm82VFlkcldTVW9FeDhwLTB1RzJGdWZzUG9wa092eDJ4R00wUjNLXzdfeDBTdkhPb1B0VkR30gHqAUFVX3lxTE1sclZrOUtnZy1KWGk2d2dTcWxNTmt0c0M4YUZzNU9wZk0xMFFkdTVqUlVjUHVoOU1GeEpiX0dVZk5fd212c1JtUVZZdjU5bFBSZ1FDUkNpZGYyMlhUTlI3VDFzVlJ4cmRLelRKdTNrMW5nTk1iX2tCbnRYWTJ2cEZqV1hJd1l4WFJ1ZF9xR0pldV9BY1JVeTQzRUhaZTA1TjRyOHFIVXpGSndDcXNXbnlwWkd2MnhoLTNoNFR0NmR0WnlVVHl5Qm5IRE91b3RUaWxMc19XdzhfUlNtVVlLUEUta09rOG5NcXdxdw?oc=5",
-        "published": "2026-11-22T09:30:00",
+        "title": "Opinión | Sobre el uso de la Inteligencia Artificial por parte de los jueces y magistrados - Confilegal",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGhOTXhHSnJuUGdPVVMyMHZtUEhGeE1lcDdsVGFLWGVLYWs3ektfRVRuNnltaVBINkRDWWpLMEFQV3ZWWTBqSHFGUnR3dlpsU2FmbFlrMDA3a3pEV1RhV1VtQWREaFlZaklhWWZzN3lMbXZ1X0lCWHlYUjZUcGdVMmU4dWFDdw?oc=5",
+        "published": "2026-11-29T05:03:25",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La inteligencia artificial está haciendo que todos tengamos las mismas ideas: un experto explica cómo evitarlo - Business Insider España",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTdIdm5UcUFPYzVZeS05WWxFeXJZQTRYSG9OZGN2TTJzRkNtdE5ubVk2ZzJ3SURLcjFWMlcxTlAyTEdRdEdMcUEzcW96UW5zQWpOT2taV3ZYN216NWJ4ZjZibnQ1c1JwWDQ1WU1yX1FJUjhwbHhXREhYaDc0Uk9mdU1reDF3dmZoa0FaLTZLZ2pBWDZJc1NXeGFORmRJZ2xjdlJNQXhQdF9nZzZuTWRPSlZjUFlXREJXZTY1ZllSSHJNMm4zZXBEaXpBRW1fZTZ3V05QWtIB2gFBVV95cUxPcHBFaW5CVnJzbjh6OG5fbVVZMnFHNGdsdVo2R3F1dElYdU1fMkM3czEyQVJCRnczZ1luQ2NTUWx1RTJmZUpYeUR1czJIeEd0UTduaUlyQnExMHhQS3lQRXFWX09sazhPeGFkZjd4d1NsdngxRjlJTGd4M2tLNVd2ZmsyY1FCX2p1RE1jci1jbTBmSG9xcTJLcnRaYXVtcVpEVW02cFRxR0x2TnRJZkNYbWNqSHBMYVVqNmRPdm5Mb3gxa2dja0tjRDZvODl3Zi1OMHA4ZFBkSnJZQQ?oc=5",
-        "published": "2026-11-22T09:18:00",
+        "title": "La infraestructura invisible de la inteligencia artificial en Sanidad - La Razón",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGg0Qlkyem50UHFwYm8yUW1mdW5uUnhRTlNndzNXOC11OUMzS3padnFwaXhMTldIR3hyanFoZjM4RjROMHNQX3BRMER4MWcwa2ZUcHdpNjQycXI3ZEhsLWVUWnRfdjNJY2w1dXphaElrTlc5RlBubkwtYldrcnh2ZGNmT0k4eHpiU0p5LW1DUGZTS0d3MDlabHVLX29Td1R0eTlGRkdGSFdMTWE3WGhpaUVULU8wbS0zOE1VTW9MeGYxTkdNZEHSAdoBQVVfeXFMTlptMnZmM1Y4T2dxd3JPV21vTTdaYUNUdXVtQkRtRXJfeW9XX3hLbnptZzVOMVVoM3k5ODRmSDdkbTd1dExBb2dZZEZ3RGlBRW5RNkxIaTd6WW1xeVlMNXJ6MVNONEoyTHV4eHNHZkJhR2xrcHFYckMtekJhQkdmakN0cWgweW5IWlVNOU9xcDdHWE9JWHVqZjZ0TGFUdDJGTy1rZU4xaE5Yc1JrMFQ1d05PYXN1enpkamt6VHRMbkhPRGo4MWhOV0dWX0JERlJXMmdmUTVoa3RvYWc?oc=5",
+        "published": "2026-11-29T05:00:25",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "La inteligencia artificial responde: ¿cuál es el resultado previsto del gran duelo entre Liverpool y Manchester United? - Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeE1JaGt0QW9VcUtfdVZPSXkyaEJEUThpdGVlTW9vcTlGdnhNdHVWZ2VtMEw0X0ljTGc2VmUwaXplWmJsX2lFTEVycVBfSG0zOFRaY1NaQXR4TmJnVEo3cmdvWDk4eGZhY2kyQkM4dG9WMUxKemFvdWdrUUFjblFXOUE4VU9velhpNGQ4bHdTdUpFNm01ZmxoTUZFMzBFNkxmbEFBbkw4RkNENUFOR1B4T0w3YWpjWHhYRU9XMUZFWVc2RWdsUDlDU2NYcHhDRk9scVRVWnNBWXdjcGtoaXVHaUpTbGE4dDR2QmptNExGbkxmdGhQelRBdS1qdGVhdw?oc=5",
-        "published": "2026-11-22T08:52:46",
+        "title": "Conversar con el ADN: así es Carbon-X, la inteligencia artificial abierta que intenta traducir el código genético - La Vanguardia",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUTdfVlp3Mm9jYUYyRWVEQUNseGlUU2RCX1dvS3RRQTRCbGdndjZNXzhTSFR6Tk9Jb0pqb2IxSFBNTHZBRzI1djBMT3dVTWJQUXJ4X29tNnVEbTRaaDk1NWJFcmdlSFNlUjBnc2tJRVpUTlVKSXp0eG56UzI1UGtvcUJkcTRYRHpFSTZ4UUpTdTBIX2ZnXzJpY0VrNVFfTWstamJWV0FTUTlLWndaZnlKNHozcGkzVHJEcHFDMU5VMXY5V3NxTDdqWGN3R05XdjhaMmo0V1RncW1KOUo0Ukw0Vk4wOTXSAeoBQVVfeXFMUG9fLUZwUGh5MmRnM2ZQdkZORzd6N2V2eUxHUlNHWmVUcDd0Z05rNW1QVW1QUmpWSWxWOUN3TFVtWGJ6SVdXMWctQUdOMTFaQ1hPcDRKX0dudWtlbkM5X1M4blhtdFFPd1FiSGlpZlNNclVKMHRSeEVKdXhWYUowNjN4OGxwaFZPNnVUdEh4cDJjUldMU0xzMElhR21FcWtvMUNWUFJtRVptbjNxQ3hhQnRvbnBVSlZpZ0syM25KLVZzaXpFQXFBNTA5TkYxLXpvZjFMaGx6all2bjFEOU5TbFV6Ri12QXF2N3JR?oc=5",
+        "published": "2026-11-29T05:00:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "Pérez Pastor: \"AutorIA nos invita a reflexionar sobre la frontera entre la creación humana y la inteligencia artificial en un entorno único\" - elDiario.es",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTkNYVE0xWTBRVHNMNkZSX1NYMWRIY1IxcHJGbnRKR1Z0OW5xcV90UWdDdlhOMlA1LVFIMWJHNEVyMnI2T1FGbEhNd2JGdFZKYW9xZEhNVkRKeTc5d2lld2RSc1BOY2hlQTZQNU1nSXRadFZ0UUZpVFRTcVJ2Vk1hbV9LZ0dWa0ZPYjg3SkdQcUFibWJLM05BdURZZDNweDJVdjhGYU1wX2d3V2w5NXNTY1hLMVRpZmFEYzF5TzFpTlV2RGdBZmZKVmhvbEZnUHFhWFNSVEtXRy1pV1BOUzgxaWY4RDM1d9IB6wFBVV95cUxQSmpSSjUzUk4wYVR6VENESXMySmhncy00a3ExZzFiWWhtbk5tOVVEaEV3ellHam1GTGJMWG1MYkZVdWt6ZzgycjdoaUlseDh4WU14WHRlOTdHMlpNck5rNGgzZl9uMlpoS2dhbi1tRmVsa2NZUW1mYUdqVGY3eFlDSmF6STVLVnJrSktxY2l1THAyYXpHMWxsbjZQMjFoT0d4Nlg4aDJOZ01GOE9rNWtBWVlLX2NZWThQYkdkdUo2MFpwRWpULVNGV2RyaFA0alE5dkV3QWZSN3pqUDJYVnhoVk5HQmY3RGwtRmxr?oc=5",
-        "published": "2026-11-22T08:12:37",
+        "title": "Cómo introducir la inteligencia artificial en el pequeño comercio: \"Nos permite dejar de hacer lo que más nos pesa para estar cerca de los clientes\" - El Periódico de Aragón",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFd3dVhQZEc1OEp4R0E2NlZjS19DZzVZOUhmUkZ4T3l2TlZfQW1idVFxbVhRZFlmdlUxUnpSM1NrT2FyREhXNE1HNlJRSWFJMlV2Nm9QNUNmSFZDVG1YQkZ6U29rV3ltcDdKc1laMkd3cFNhSHB5VHBOS1JEQnVWekVLdE1laFNEdmdkbEZiUVBHY1Rlck1jTUJCZ3RyNmlseFlnb3liLUFsYmhJaWxpYWFoRlVZd0xUcHg0ZFVFd9IBxAFBVV95cUxOY2I4ZlJQd2UzTFJ4RzZyc1VBZ2pJbDRidjkxaVRuZDZ3WjhBQlFTLXZ2N25tRHVmS3Ewc3d6bnBFTGh3dW50UTJ2VFdVOFROWjQ3a0ozcFVqTjZ2a1hFTmFfcy1GUjRWeFA3WFV3VzZ2Uk5XSUt1dTRQdkpneVZoVXF4c1lnaWVrSEpGLXc0LWwyTUllWUJxMEI3OG96YWtOX25MeGlielV4eWo3RWEtUWk1RnBIeUlsd3U5ZHl2X2taN214?oc=5",
+        "published": "2026-11-29T04:30:17",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
       },
       {
-        "title": "¿Qué coche compraría la inteligencia artificial en España con 30.000 euros? Hemos hecho la prueba y así nos ha sorprendido - Motor EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGRXT0VMZ01RdFN5eUV3QVRzQThuUWpvZGt3RWxLV2RtamVMZ3dGaWQ2RGFrU3NWa0VxeHRoVk55UFNJRno4cEtWSVRpcXFJWEhhUTdma2tfMm41dkxIR3RpNC13M05obE80QnZfeHBnQVVVa3pEdk4wVVN5OVN0N0V3ZU9rSGRYeGhfQzYxenVra21aczk5SzE3WFJCcUtHTDRWY0ZXLXZHMmxVb3l0WmNtTC1RWnhGLW5NdXEzVHRkM3BlZVotMDVFdTBJYUo0V3hQNU9OUDZVY2xSY1lfaXdQV1poeWowLVdNYUh30gHzAUFVX3lxTFBEMjEybkxqY0VKYnhVdUN6aHlpWlJ3aDU5NnVvTUg4Rmhpa3dDSlpuN2hRdGpGcWZoVTNJLXN5OFotZEVYNDU3eHFGdlUxQnBWU1MwX0lNNWh6X0UxTlc3bVJMaVhfVDBPbEJmUzBjTWxuZ2M4YkNDYUl1NGNHNzlOOUlyX3p5aGVDLVIzLWVUUk9iOEQ5bHFRYTg3bk9sTXhTc0t4RlpkTGRsdGNmZXI0ZURuX3I2TGFJRWFOMXlMa0lFbmd4SEoyYUVEZzloV0hsODRSSE03Y2JwM3U3cmdZSUtDaGpjM2xKc0Q1U05nLXRGaw?oc=5",
-        "published": "2026-11-22T07:51:34",
+        "title": "AEVA acerca la inteligencia artificial al trabajo diario de las empresas de Valdeorras - Somos Comarca",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV2RrdUhkQU0zZ3FZdlhWUkFKQko0b3NxZzJ5Q3FaVk10aFhTV0psckEyNlQteks3aENpT1BaS3BSX2xDV0ZNLXNQMV9fTDBlNkxwdXctZWVlYXNuM3V2ampkaVp1S3EzRjdhUmlEdWpGU2JXQ0xlX05MR0owU2loVjFYUEdpM0U0aEhDVGtTVVJkbjlvZ0JUU01CU3FpMTN0LXNGa2hxTUFvdjFRUmRDNE0tLTR3QmdlTldvQlpnQTRuWXcyQkIyb1M5cnI4UjAyeVhsRkp4OErSAd4BQVVfeXFMT3hYMHF4ZGNnc05YbVZlT2N6RFpUMUhmNkRQeTBpdTVMRWFuQnVTZXNOdHZmZXNNZXBpN1RpVXpWdXd1ZjFCR1ZOeExWV1BUU3R2cTZoOTBkN2FhaGMzS2JicFVUZHpwMnF0aDF0U2g3eFBtMVplUHVtRzlWaXVEeWYzTGc2MHBSeHdXZDRfWnRsTkpSNHFoeV9ISVdRTTN6a0Y5ZXllem5xbEZRU0cwRUZxNGdvSXdzbjNGeUdscDloMTFIa3dBdXBoNUlXOU8yU25ZZ0owd2FtWG1aelV3?oc=5",
+        "published": "2026-11-29T04:30:00",
         "source": "news.google.com",
         "summary": "Google News",
         "category": "Hardware"
@@ -588,91 +501,67 @@
     ],
     "Mercado": [
       {
-        "title": "José Antonio Moliner González (General de División del Ejército del Aire): \"La IA y los problemas éticos en operaciones\" - CANTABRIA DIRECTA - cantabria directa",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3ZIcUJPYldnaFdMUTVWT3FZMGc4SGdOR1NBVFhpYXQ1TXBUM1ZCNzFpc184b3BOTWR5LTFVYkpZUU1rVlBpX0hOZ3pxbzVmRjQ3enU1VUdkTDc4Ymo4NDlWRkF3bGZfNnN3Yzk3V0ZRenBXU1VOaWZRRUkzUzZGakpSekVtZzZyMzJJa1NXS3lNTkw5X2FLbHV3MmxCQld0REppZ2h3?oc=5",
-        "published": "2026-11-22T14:45:30",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "La IA se queda con las tareas de los jóvenes y complica su acceso al empleo - Cadena SER",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVpDbnZ6YXpCNThKWjE3WG94OUZiY2ZvaEd5dzFkN1E1Qk5ETUo4eFJGam5IekNnaTNGUF84ZHNFOXJVZEs0Y3RWLWpoZGhQYmxRRWJ3d1poZE1Qa2FicDFTcjA2Q3lFLUdkMTVUTWZtR25lcDJKQzdnRUMxNGRCbEhhZklMcENKWmtwOXFlbXpLTldOUHBtSmNLTkt0WjgydjBlM0JZaUZRenRMY1cxQ2p4YXB0amNVaF84TXEyNWZPN0VfWnY5a9IB3AFBVV95cUxOUEQtaDllUG0xTTF2VWh0NmljbFJ3ZzdkeUsySlZrUF9TVnh5X19YZ00yY3ZpYVRKQjNWSFpxNjQzZGFWa2lIaDY5YXNWMVJMQTFyMHN5dXB3aFFsUUVTVkUzV1dzX0RkejVTVFJadUFRVzcyREVwbkhFZjhUYm9wUUpmSlFxWGNPSW16TDM2anRKY0hCZkRQTEFrR3NkeXVFa0N2YzlpanZ3V2hpbHk2cWk3NUNkc3hyNkRTTGdoNjBEZjdvM3VCWVVZOTFyY2hHR2VYdzFOQ3F4b3Vt?oc=5",
-        "published": "2026-11-22T09:39:22",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "Así funciona la maquinaria de Pekín para dominar la era de la IA - RTVE.es",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDZILXY3WEdMMHZ2R3ZJRlVoVHgyUkcyQVJ3ZmZmYTQzMEg3UDk2b0FTdmRqNnpvVXVhbThaV2xfSGN5QTNOYXdJMGJaem9fdGFQNGRsSGNjQk4ycTJ6WDZHcG9XZl9KVkZwMHlkTHVxVXBsOTlNMTdhUHBDR2UtUVhwclJNZVJ3ajFVcktiODZvRnFoX2ZmaFAzUHF5TmlIcFRLdW9sbmkwQjQ1TFREazF2ejhRNllpV0NkOE1UZjBZV1E?oc=5",
-        "published": "2026-11-22T08:17:04",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "Bankinter: la IA recorta 40% el tiempo en tareas rutinarias - El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk1YV0c5M0dqYTBzZmpzNEVtTHNBX2RHVURnU3pud000Y1pWMVJZVWFPQ2ljS2w1MXR0enc2QnBOcTk1YlhBVnJoYk9jYU1uNERpYktMdWh3MTBEZUdUMDgyUHd5N01pMDJxWTB6SjV4V2haaDNNYlpnd0o5Tlo5cm9haUI4cGpJcGxvRHVzU3lQdw?oc=5",
-        "published": "2026-11-22T06:33:25",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "ASML, con armas para defender su dominio tecnológico en la vorágine de la IA - Cinco Días",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlktVk1PZlZHLWo0X2xjRFF5c1Iwa1gzTHZPWHRnYkJiek5IMTVDeWhvaXlFeVQwbmFkSVdXaG00OFRBSHl6OXRZUHMtWDd0T09nMHVaVFhnTW8wMVpOZXlqems4U1hFS2d4MUxCYktDNzA2T3FPS0NvaGZSX1AtY3RobllKWkl5SFFTLTZBak0wazdaVFZBUFpKM0JCVWNNNm4za0p2TzhtaFNaa2RFVDJ5T2toZVlDeHF0QncxNWt4cGtacldjVE12d3F5UjNlQXl1R241ZDjSAewBQVVfeXFMT0VLQ1NrbkdCa0YwWmUzMm8xb0sxd2Z6UnRZc2RudWU2VnhKYWhJZ1BrYUlxSzJtVkxUV2RUZmxNUXQ2WUVMWEt5bXhBc2ZEc3RZeWZsUDBRaVk3Sl9jOFlCZ3RUbmlOUTZPVTVjRDFXaVZqSmRSRDFPdGVoU2NHaXNRYjVDa3JRRlJhOFRzYVpBNkI5WlowM1NkLVRMdHVYQVlJWWx6UXNnVm5QU05GSndzTFU2OXB2UzZrMnRadXZ5d3hLV0hTeUZZMnJXbEVjcWg1X3JuM3dZcFMzekpUakxTX1hmWDJsR1poWGI?oc=5",
-        "published": "2026-11-22T04:30:00",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "Apple desarrolla su propio agente de IA para competir con OpenAI y Anthropic - Bitfinanzas",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUFpc3U1NERCOHlnRmo0WDRUMDAxRUg2MFZvU1dWdEVZdGgzVHVXYXpzaU1wWENCNTgxaXFnTG9uTGluQjFiQTc2QmxfVVRxNC1RcVlSQ0thaVVBLUNjZkdxVTBIQ3IxV3E2RXM1bTg2U3h0M0xZc2VXbmJMTGtDT2xpOA?oc=5",
-        "published": "2026-11-21T17:31:32",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "Cómo recuperar recuerdos con IA: la nueva cita para mayores en Salamanca - SALAMANCArtv AL DÍA",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORl9kWlNvRVF5TFRhNC1NNzFVMTRxWUVOemtpZmQwcHkxOXJSVlYxSjZHWkptWkVtLWRIYVBxQ0JRUUxmSnRSaHkzUE5ST2JzTGFHNWRmaDVVOE9rc1p5Y24xd3BuMTJRN0RXdUxWN0x5ZXVINGZpVTlqXzBla2hpNkt2NDBBMTZxNGdEYmk1NUp1Sjd1emoybWtfenZ4VUlpMzVZUWx0Wk1jUVZHSDZkWHdaMEhiSGZXQU9xdjRTWkJ3RWIx?oc=5",
-        "published": "2026-11-21T11:16:00",
-        "source": "news.google.com",
-        "summary": "Google News",
-        "category": "Mercado"
-      },
-      {
-        "title": "Los \"millonarios de papel\" de la IA: Anthropic crea miles de ricos mientras blinda el poder de su cúpula",
-        "link": "https://www.eldiario.es/tecnologia/millonarios-papel-ia-anthropic-crea-miles-ricos-blinda-cupula_1_13677805.html",
-        "published": "2026-11-20T21:08:30",
-        "source": "eldiario.es",
-        "summary": "Los \"millonarios de papel\" de la IA: Anthropic crea miles de ricos mientras blinda el poder de su cúpula Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
-        "category": "Mercado"
-      },
-      {
-        "title": "Dario Amodei, CEO de Anthropic: “La IA podría comprimir un siglo de progreso médico en una década”",
-        "link": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
-        "published": "2026-11-20T10:09:45",
+        "title": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+        "link": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+        "published": "2026-11-29T13:00:27",
         "source": "xataka.com",
-        "summary": "Dario Amodei, CEO de Anthropic: “La IA podría comprimir un siglo de progreso médico en una década” Webedia Xataka Suscríbete a Secciones Cargando... La acción cerró su primer día en 97,17 dólares , un 17 % por encima del precio de oferta de 83 dólares, tras abrir en 111,50. Para dar la bienvenida a los presentes y futuros inversores de su laboratorio de IA, Dario Amodei, CEO de Anthropic, dejó caer unas palabras en X .",
+        "summary": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos Webedia Xataka Suscríbete a Secciones Cargando... Como muchas páginas de la administración española, la del INE no es precisamente moderna: pese a dar acceso a la información completa, encontrarla es una tortura.",
         "category": "Mercado"
       },
       {
-        "title": "El Gobierno obliga a las telecos a rebajar un 25% la tarifa de teléfono fijo e internet a los perceptores del ingreso mínimo vital",
-        "link": "https://www.eldiario.es/tecnologia/gobierno-obliga-telecos-rebajar-25-tarifa-telefono-fijo-e-internet-perceptores-ingreso-minimo-vital_1_13671484.html",
-        "published": "2026-11-17T15:40:53",
-        "source": "eldiario.es",
-        "summary": "El Gobierno obliga a las telecos a rebajar un 25% la tarifa de teléfono fijo e internet a los perceptores del ingreso mínimo vital Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
+        "title": "Sí, debemos sentir pánico por la IA - EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGlBMnNvUTJoNHgyazltRXJUNWw4UUMyNHZDdzdYVDFQT0ltWk14aEFqUk03cEFFTVJVSUVCdnFpUnd0UDZOWWJQcmh3T2xoMTFGZy1UT1NDMDFJZkhjMEgtX2phMHNNTmNKWnVaczNZV3lLVTdiclpoOTRDVlo5MNIBlAFBVV95cUxQRnBheC1UVEkxWUU5clhJcERBV2tSbHRYeVRJYWhsZV9YdlNJZkRIb2RZZUtScU8zQTdRal85Vkl2a2pxaFYwcmRPczVXVE5rZkRLREdicWVHVlhWUjdDUzNTdldxdGQtSDZwY1p2elI5VENPdG9OTnM5UW9PWl9yRXFEVlJtNkNBT1pETEgzUTdTam9s?oc=5",
+        "published": "2026-11-29T04:30:00",
+        "source": "news.google.com",
+        "summary": "Google News",
         "category": "Mercado"
       },
       {
-        "title": "Un error oculto desde julio desató el gran apagón de Microsoft que tumbó Teams y Outlook",
-        "link": "https://www.eldiario.es/tecnologia/error-oculto-julio-desato-gran-apagon-microsoft_1_13669749.html",
-        "published": "2026-11-17T09:28:08",
+        "title": "Si le preguntas a la IA por quién votar, muchas dirán Frente Amplio o Vox. Su respuesta tiene truco - El Confidencial",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2h6czlqLWRTaGRhbXdJY21rNkJ6UUk1cW9hMGJvcEo5TndKcVpfUDFfbTBpZUhTSkVsUW5FeENnZmM0ZmxsYkxJV04wWW1Oc1FzRVF5MDBFOWYyUnNNRWpSbUFkVHpxVXhpbkRzMG41S3lVbndoZFlEaWpnRHZDYXl2Q1R2Y0pRWDNsekhuMEloMExoY2RHSzBfaDVKdEZncElGZUkzc0UtZGhwYmdxUU5ubHB6WTVsbEEtX0drV1pHdTduNnlZVUQxOWkwMGd0ejVHTUloSGo4M2U5NVhxMkl3?oc=5",
+        "published": "2026-11-28T17:39:00",
+        "source": "news.google.com",
+        "summary": "Google News",
+        "category": "Mercado"
+      },
+      {
+        "title": "Excedentes renovables para entrenar la IA, según el MIT - El Periódico de la Energía",
+        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOam0za19JLWNJZzAxSFcwdmxBcGozMThTb0oxcXJzSTNFai0wVWQ1MUtvdWFVbU42RWdtcmh4SWxEVjlWTUhxX0pMM0RnN1k4UnRkUW4xQ25Genl5WE0yWk5LSHBmejlSQ1NIWEE1eDZfelp5X1VkQ1lycF9POEcwc2RpQ045OGNlY3VURkx5Yk1qbnhHRG1Fd2U4R21tcXJnbmpnYzVHZDRZd2RxQTc0TDlNdTkxVlZUN2dUa2VPNXJKTzhlRlNrbU5GNWNiVUxkVDBXdEJKWHc4Yk1VdDJnVk5XYU9DaUNNWE45Z0NiTnprQmw3Tk94OTN5bW44WnFUeWVGLThOZ0YtUjUzb2hQc3lDUXFrZw?oc=5",
+        "published": "2026-11-27T23:03:21",
+        "source": "news.google.com",
+        "summary": "Google News",
+        "category": "Mercado"
+      },
+      {
+        "title": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real",
+        "link": "https://www.eldiario.es/tecnologia/ia-ia-campana-desata-avalancha-memes-silencia-impacto-real_1_13695902.html",
+        "published": "2026-11-27T22:26:51",
         "source": "eldiario.es",
-        "summary": "Un error oculto desde julio desató el gran apagón de Microsoft que tumbó Teams y Outlook Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
+        "summary": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real Hoy hablamos de... Verás las noticias de esta portada en el módulo de ediciones locales de la home de elDiario.es. TARJETA CADUCADA Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es.",
+        "category": "Mercado"
+      },
+      {
+        "title": "Transformación digital inclusiva con IA en Jalisco - Gobierno de Canarias",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0ptSW5vcjdyYVloLUFReVB3Y2JQelFtWDZObEVrNFkxWmZmYmJKdEpxS3FpTUQtWnBISk92cTZDM0pUODUtRlFESGlYYko1SUUyX2hOVlI1Y3UxNnkySHFVb3ZQWU5UVjdQbk5kTWJKdWhpRkhZZmw0QjVkcWJDLWV0ZWFNcnRQcXB3c0o5RXY1SlMyaTQxY3piZ29WTFZoWUVOUEhKcEVRRnM?oc=5",
+        "published": "2026-11-27T08:00:00",
+        "source": "news.google.com",
+        "summary": "Google News",
+        "category": "Mercado"
+      },
+      {
+        "title": "Las 250.000 páginas de una IA con la presunta solución a un enigma irresoluble conmocionan al mundo de las matemáticas - EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUTI5RnhSVTZjbG5qaVB1aVpQRTNuTzAycVZUMnVFYzh5Y29zTS1LVkpSb3F3ZW11MFlmOTZiTWlUX2t1cnFQTkJSZHVBSGNpemtVTWFZMGFBcUs0akt0Q2tCWHN4bjNuLWFzcGRZOEFycWpMSjNzakRXR1FtZHR4dHA1OE1PQTl4ZVNWdm1aRDk1bndJYW4wMktqWEJFSW1OVmVnV3NaVVgza016UlNSX3dZLUNlVWJ4MHkxRzZMcjdOQTNGUVZNQWp5TTE0VkZDU1EyNkQ4N2s3cktjaVZpampFQ3VCUnVGdlFCeEM0SzBNUdIBhgJBVV95cUxQM25SM1NkdlZHWEU3QWhVcDE2ODYxMTNzM1c2Q3JfTjlLNlpmWThUNTFsclAtcXYxNE9TSE1nU20yYnM5dk1CRFAwbm51ZVZpUGREZjZLU0RhVjZ4T1BBX1c3TjBFbTBqTmtEakMwNHdVNl90bW40RzgzVXBZLUQxbmNiY2dXUWF2aHptZW9qYjlBQmN0b3hUU0lZRmYzOFVRM1IzcUl2WEhjeTFJTGVqeVZzZ3RBVmdaUnd1dUJ3eWdtdmdhdWMxdlh4NzBlWWk1NFFHOFdNQlY1bkMxOEkxSktSUjFvVUxWMWs5QWpLVjVpTVprRU14NDM4aXpSb29jOTRKSkRR?oc=5",
+        "published": "2026-11-24T04:30:01",
+        "source": "news.google.com",
+        "summary": "Google News",
+        "category": "Mercado"
+      },
+      {
+        "title": "La IA corporativa avanza a paso lento: la usan solo tres de cada diez empresas andaluzas - El Conciso",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEYxX1E4cDY4RlJKaG5xQjFiSjlpME9wSkJLek5fMUdadmxEWFFwaGZyeUJLeHo5UzkzcHdaUUZ1R281YXFMZmNFazcxTnd3eVlfdzMzTEVxQTkwSWlXTjdHVWFDQ0hYR3NFSVhtN0szaURnM0hETHRmSXdraTVrNkZXRmdQRWxrVWQyNjd0NNIBlAFBVV95cUxQck5zU3AyRTNGSld1VnhYZ0RkbUxDbGhLWElhbFBlbmpHaTQ1RkQ1VW1zdGd0NHFVYW5zY0g2TW55VFluU1dxbGJRRnl5ejVhbDdrdXVVb1JqdU1nZHNMUkpEeVpkZURBRHNLbmJDU0YybnN5Qno5cVNmUzZuS3ZwUzJrRktrNlJOQmo1REVRWEZDLWJs?oc=5",
+        "published": "2026-11-23T05:00:45",
+        "source": "news.google.com",
+        "summary": "Google News",
         "category": "Mercado"
       }
     ]
